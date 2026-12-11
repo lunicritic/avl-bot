@@ -1,6 +1,7 @@
 {
   "name": "league-discord-bot",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "description": "AVL Discord bot with matchup posting, claims, results, reminders, and playoff workflows",
   "main": "index.js",

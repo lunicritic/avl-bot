@@ -19,3 +19,7 @@ Run `npm run check` and `npm test` for offline source checks and regression test
 ## Deployment-specific content
 
 The images in this distribution are generated neutral examples. The country badge filenames preserve the existing country-selector lookup. Configure league copy, optional channel announcements, spreadsheet layouts, and service links for your installation. Provider API URLs and generated example values in tests serve different purposes from operator-supplied credentials. Font licensing and copyright notices accompany each bundled font.
+
+## License
+
+The bot code is available under the [MIT License](LICENSE). Bundled fonts retain their accompanying license notices.
