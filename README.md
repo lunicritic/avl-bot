@@ -1,5 +1,7 @@
 # AVL Bot
 
+[Public changelog](CHANGELOG.md) · [Development history](docs/history.md) · [Contributing](CONTRIBUTING.md)
+
 A single-guild Discord bot for league registration, roster transactions, weekly match operations, results, and season administration. The optional graphics tools render match cards and event assets.
 
 ## Local setup
