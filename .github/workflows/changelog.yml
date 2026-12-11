@@ -1,0 +1,36 @@
+name: Changelog
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  public-change-note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check that runtime changes include a public note
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          PULL_NUMBER: ${{ github.event.pull_request.number }}
+        shell: bash
+        run: |
+          gh api --paginate --slurp "repos/$REPOSITORY/pulls/$PULL_NUMBER/files?per_page=100" > "$RUNNER_TEMP/pr-files.json"
+          node - "$RUNNER_TEMP/pr-files.json" <<'NODE'
+          const fs = require('node:fs');
+          const files = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).flat();
+          const relevant = /^(?:src\/|gfx\/|assets\/|seeds\/|examples\/|scripts\/(?!test-|run-tests\.js$|check-source\.js$)|(?:index\.js|package(?:-lock)?\.json|\.env\.example|railpack\.json)$)/;
+          const affectsUsers = files.some(f => relevant.test(f.filename) || (f.previous_filename && relevant.test(f.previous_filename)));
+          if (affectsUsers) {
+            const note = files.find(f => f.filename === 'CHANGELOG.md' && f.status !== 'removed');
+            const hasEntry = note?.patch?.split('\n').some(line => /^\+[-*] \S/.test(line));
+            if (!hasEntry) {
+              console.error('Add a new bullet to the Unreleased section of CHANGELOG.md for this change.');
+              process.exitCode = 1;
+            }
+          }
+          NODE
