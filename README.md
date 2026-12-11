@@ -1,4 +1,4 @@
-# League Discord Bot
+# AVL Bot
 
 A single-guild Discord bot for league registration, roster transactions, weekly match operations, results, and season administration. The optional graphics tools render match cards and event assets.
 
