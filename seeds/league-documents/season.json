@@ -1,0 +1,11 @@
+{
+  "id": "s5",
+  "league_name": "Example Volleyball League",
+  "season_number": 5,
+  "season_roman": "V",
+  "qualifiers_format": "Swiss",
+  "qualifiers_rounds": 4,
+  "playoff_qualifiers": 6,
+  "timezone": "Australia/Brisbane",
+  "spreadsheet_sync_enabled": false
+}

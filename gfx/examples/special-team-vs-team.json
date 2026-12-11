@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "north-south-playoff-feature",
+  "graphic_type": "playoff_feature",
+  "metadata": {
+    "league": "AVL",
+    "season": "SEASON III",
+    "stage": "PLAYOFFS",
+    "round": "LOSERS SEMI-FINAL",
+    "region": "OCE",
+    "series": "BO5"
+  },
+  "teams": [
+    { "name": "NORTH", "short_name": "NOR", "colour": "#E0AF1B", "logo": "../../assets/season-iii-icons/club-03.png" },
+    { "name": "SOUTH", "short_name": "SOUTH", "colour": "#176FC4", "logo": "../../assets/season-iii-icons/club-04.png" }
+  ],
+  "players": [
+    { "name": "PLAYER A", "username": "player_a", "team": "NORTH", "subject": "../../src/gfx/templates/classic_matchcard_v1/assets/subject-left.png", "scale": 1.05, "offset": [-0.02, 0] },
+    { "name": "PLAYER B", "username": "player_b", "team": "SOUTH", "subject": "../../src/gfx/templates/classic_matchcard_v1/assets/subject-right.png", "scale": 1.03, "offset": [0.01, 0] }
+  ],
+  "palette": { "background": "#F4F3EE", "surface": "#DCE3EB", "ink": "#111318", "primary": "#E0AF1B", "secondary": "#176FC4" },
+  "copy": {
+    "eyebrow": "AVL PLAYOFFS",
+    "headline": "THE REMATCH",
+    "subheadline": "LOSERS SEMI-FINAL",
+    "editorial_lines": ["Cup match", "Winner advances."],
+    "footer": "OCE / BEST OF FIVE"
+  },
+  "layout": { "preset": "editorial_split", "headline_scale": 1, "show_team_rows": true },
+  "typography": {
+    "fonts": { "headline": "../../assets/channel-headers/Montserrat-Bold.ttf", "body": "../../assets/sheet-fonts/Tomorrow-Regular.ttf" },
+    "sizes": { "headline": 285, "subheadline": 72, "body": 42, "label": 31 }
+  },
+  "effects": {
+    "enabled": true,
+    "preset": "dramatic_playoff",
+    "stack": [],
+    "texture": { "path": "../../src/gfx/templates/classic_matchcard_v1/assets/texture.png", "opacity": 0.08, "blend": "overlay" }
+  },
+  "output": { "width": 3840, "height": 2160, "preview_scale": 0.25, "format": "png", "quality": 96 }
+}

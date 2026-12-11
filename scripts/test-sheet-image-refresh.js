@@ -1,0 +1,10 @@
+const assert = require("assert/strict");
+const { nextSheetImageRefreshAt } = require("../src/sheet-image-refresh");
+const now = Date.parse("2026-10-13T00:00:00Z");
+const hour = 60 * 60 * 1000;
+const url = (expiry) => `https://cdn.discordapp.com/attachments/1/2/flag.png?ex=${Math.floor(expiry / 1000).toString(16)}&hm=signed`;
+assert.equal(nextSheetImageRefreshAt([url(now + 24 * hour)], now), now + hour);
+assert.equal(nextSheetImageRefreshAt([url(now + 24 * hour), url(now + 45 * 60 * 1000)], now), now + 15 * 60 * 1000);
+assert.equal(nextSheetImageRefreshAt([url(now - hour)], now), now);
+assert.equal(nextSheetImageRefreshAt(["not a URL", "https://example.com/image.png", url(now).replace(/ex=[^&]+/, "ex=invalid")], now), now + hour);
+console.log("Expiry-aware sheet image refresh tests passed.");

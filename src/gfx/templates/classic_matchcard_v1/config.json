@@ -1,0 +1,260 @@
+{
+  "id": "classic_matchcard_v1",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "max_scale": 2
+  },
+  "assets_dir": "assets",
+  "fonts": {
+    "headline": {
+      "env": "GFX_HEADLINE_FONT",
+      "bundled": "../../../../assets/channel-headers/Montserrat-Bold.ttf",
+      "postscript_name": "Montserrat-Bold",
+      "label": "Montserrat Bold"
+    },
+    "details": {
+      "env": "GFX_DETAIL_FONT",
+      "bundled": "../../../../assets/sheet-fonts/Tomorrow-Regular.ttf",
+      "postscript_name": "Tomorrow-Regular",
+      "label": "Tomorrow Regular"
+    }
+  },
+  "background": {
+    "asset": "background.png",
+    "reference_colors": {
+      "left": "#2A3C5C",
+      "right": "#1A6D73"
+    },
+    "split_top_x": 998,
+    "split_bottom_x": 913,
+    "preserve_white_threshold": 250
+  },
+  "anchors": {
+    "left": {
+      "logo": [
+        0,
+        0,
+        870,
+        930
+      ],
+      "subject": [
+        0,
+        278,
+        955,
+        802
+      ]
+    },
+    "right": {
+      "logo": [
+        1065,
+        0,
+        855,
+        1080
+      ],
+      "subject": [
+        895,
+        352,
+        1025,
+        728
+      ]
+    }
+  },
+  "transforms": {
+    "min_scale": 0.25,
+    "max_scale": 2,
+    "max_offset": 540
+  },
+  "logo_treatment": "white_silhouette",
+  "subject_alignment": "bottom",
+  "text": {
+    "region": {
+      "font": "headline",
+      "size": 128,
+      "ink_center_x": 165,
+      "ink_top": 73,
+      "max_width": 280,
+      "fill": "#FFFFFF",
+      "shadow": true
+    },
+    "left": {
+      "font": "headline",
+      "size": 128,
+      "ink_center_x": 431,
+      "ink_top": 853,
+      "max_width": 770,
+      "fill": "#FFFFFF",
+      "shadow": true
+    },
+    "right": {
+      "font": "headline",
+      "size": 128,
+      "ink_center_x": 1480.5,
+      "ink_top": 853,
+      "max_width": 770,
+      "fill": "#FFFFFF",
+      "shadow": true
+    },
+    "round": {
+      "font": "details",
+      "size": 64,
+      "ink_center_x": 925.5,
+      "ink_top": 627.5,
+      "max_width": 620,
+      "fill": "#000000",
+      "shadow": false
+    },
+    "league": {
+      "font": "details",
+      "size": 37.333333,
+      "ink_center_x": 923.5,
+      "ink_top": 691,
+      "max_width": 600,
+      "fill": "#000000",
+      "shadow": false
+    }
+  },
+  "round_format": "{round_label}: MATCH {match_number}",
+  "shadow": {
+    "sigma": 20,
+    "offset_x": 0,
+    "offset_y": 0,
+    "opacity": 1
+  },
+  "source_cleanup": {
+    "transparent_text_rects": [
+      [
+        40,
+        60,
+        250,
+        120
+      ],
+      [
+        220,
+        830,
+        420,
+        140
+      ],
+      [
+        1350,
+        830,
+        260,
+        140
+      ]
+    ],
+    "white_text_rects": [
+      [
+        645,
+        620,
+        565,
+        65
+      ],
+      [
+        675,
+        687,
+        500,
+        40
+      ]
+    ],
+    "shadow_clear_rects": [
+      [
+        0,
+        0,
+        340,
+        250
+      ],
+      [
+        160,
+        775,
+        545,
+        280
+      ],
+      [
+        1280,
+        775,
+        390,
+        280
+      ]
+    ]
+  },
+  "stack": [
+    {
+      "name": "Background/Team Colours",
+      "source": "background",
+      "blend": "normal",
+      "opacity": 255
+    },
+    {
+      "name": "Dots Background",
+      "asset": "dots.png",
+      "blend": "multiply",
+      "opacity": 30
+    },
+    {
+      "name": "LOGO R",
+      "source": "right_logo",
+      "blend": "normal",
+      "opacity": 60
+    },
+    {
+      "name": "LOGO L",
+      "source": "left_logo",
+      "blend": "normal",
+      "opacity": 60
+    },
+    {
+      "name": "GFX R",
+      "source": "right_subject",
+      "blend": "normal",
+      "opacity": 255
+    },
+    {
+      "name": "GFX L",
+      "source": "left_subject",
+      "blend": "normal",
+      "opacity": 255
+    },
+    {
+      "name": "Details Shadow",
+      "source": "shadow",
+      "blend": "normal",
+      "opacity": 255
+    },
+    {
+      "name": "Details Frame",
+      "source": "details",
+      "blend": "normal",
+      "opacity": 255
+    },
+    {
+      "name": "Scaffold (hide)",
+      "visible": false,
+      "blend": "normal",
+      "opacity": 60
+    },
+    {
+      "name": "Additive",
+      "asset": "additive.png",
+      "blend": "additive",
+      "opacity": 160
+    },
+    {
+      "name": "Overlay",
+      "asset": "pink-overlay.png",
+      "blend": "overlay",
+      "opacity": 96
+    },
+    {
+      "name": "Texture Overlay",
+      "asset": "texture.png",
+      "blend": "overlay",
+      "opacity": 60
+    },
+    {
+      "name": "Gold Border",
+      "asset": "gold-border.png",
+      "blend": "additive",
+      "opacity": 150
+    }
+  ]
+}

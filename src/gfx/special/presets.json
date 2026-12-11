@@ -1,0 +1,46 @@
+{
+  "layouts": {
+    "editorial_split": {
+      "info_width": 0.42,
+      "subject_zones": [[0.39, 0.1, 0.38, 0.9], [0.66, 0.08, 0.36, 0.92]],
+      "headline_box": [0.035, 0.2, 0.36, 0.28],
+      "copy_box": [0.04, 0.54, 0.33, 0.33]
+    },
+    "split_duel": {
+      "info_width": 1,
+      "subject_zones": [[0, 0.14, 0.55, 0.86], [0.45, 0.14, 0.55, 0.86]],
+      "headline_box": [0.2, 0.04, 0.6, 0.2],
+      "copy_box": [0.28, 0.76, 0.44, 0.2]
+    },
+    "player_spotlight": {
+      "info_width": 0.48,
+      "subject_zones": [[0.42, 0.04, 0.58, 0.96]],
+      "headline_box": [0.045, 0.24, 0.39, 0.29],
+      "copy_box": [0.05, 0.58, 0.35, 0.28]
+    }
+  },
+  "finishes": {
+    "none": [],
+    "editorial_clean": [
+      { "type": "colour_overlay", "colour": "@secondary", "amount": 0.06, "blend": "soft-light" },
+      { "type": "grain", "amount": 0.08, "size": 1.2, "seed": 904 },
+      { "type": "vignette", "amount": 0.12, "radius": 0.72 },
+      { "type": "sharpen", "radius": 1, "amount": 0.3 }
+    ],
+    "dramatic_playoff": [
+      { "type": "additive_wash", "colour": "@primary", "amount": 0.12, "position": [0.2, 0.48], "radius": 0.56 },
+      { "type": "additive_wash", "colour": "@secondary", "amount": 0.1, "position": [0.82, 0.38], "radius": 0.48 },
+      { "type": "colour_overlay", "colour": "@secondary", "amount": 0.08, "blend": "soft-light" },
+      { "type": "glow", "radius": 10, "amount": 0.11 },
+      { "type": "grain", "amount": 0.12, "size": 1.35, "seed": 904 },
+      { "type": "vignette", "amount": 0.2, "radius": 0.68 },
+      { "type": "sharpen", "radius": 1.1, "amount": 0.42 }
+    ],
+    "print_texture": [
+      { "type": "colour_overlay", "colour": "@primary", "amount": 0.06, "blend": "overlay" },
+      { "type": "grain", "amount": 0.16, "size": 1.7, "seed": 904 },
+      { "type": "vignette", "amount": 0.1, "radius": 0.76 },
+      { "type": "sharpen", "radius": 0.8, "amount": 0.25 }
+    ]
+  }
+}

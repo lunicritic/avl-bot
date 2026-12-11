@@ -1,0 +1,16 @@
+{
+  "scene_spec": {
+    "schema_version": 1,
+    "id": "playoff-editorial",
+    "composition": "two_player_editorial",
+    "subjects": [
+      { "id": "player-a", "manifest_path": "REPLACE_WITH_PREPARED_SUBJECT_A_MANIFEST", "side": "left", "pose": "hero" },
+      { "id": "player-b", "manifest_path": "REPLACE_WITH_PREPARED_SUBJECT_B_MANIFEST", "side": "right", "pose": "challenge" }
+    ],
+    "camera": { "preset": "low" },
+    "lighting": { "preset": "dramatic_playoff", "colours": ["#2575FF", "#FF354F"] },
+    "environment": { "preset": "studio", "colour": "#121620" },
+    "render": { "width": 1920, "height": 1080, "preview_scale": 0.5, "preview_samples": 16, "final_samples": 96 },
+    "notes": "Use resolved team colours. Analyze the reference before choosing composition; inspect the preview before final render."
+  }
+}

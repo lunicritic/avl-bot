@@ -1,0 +1,10 @@
+{
+  "revision_spec": {
+    "scene_id": "playoff-editorial",
+    "expected_revision": 1,
+    "set": { "camera": { "lens": 48 }, "lighting": { "strength": 1.2 } },
+    "subjects": [
+      { "id": "player-a", "transform": { "position": [-1.2, 0, 0] }, "pose": { "preset": "hero", "bones": { "head": [0, 0, -12] } } }
+    ]
+  }
+}

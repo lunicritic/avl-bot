@@ -1,0 +1,25 @@
+{
+  "template": "classic_matchcard_v1",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "left": {
+    "team": "NORTH",
+    "color": "#2A3C5C",
+    "logo": "assets/logo-left.png",
+    "subject": "assets/subject-left.png"
+  },
+  "right": {
+    "team": "SOUTH",
+    "color": "#1A6D73",
+    "logo": "assets/logo-right.png",
+    "subject": "assets/subject-right.png"
+  },
+  "match": {
+    "region": "CUP",
+    "round_label": "ROUND ONE",
+    "match_number": 2,
+    "league_line": "VOLLEYBALL LEAGUE"
+  }
+}

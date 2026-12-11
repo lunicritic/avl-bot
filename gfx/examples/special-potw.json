@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "north-player-of-the-week",
+  "graphic_type": "potw",
+  "metadata": { "league": "AVL", "season": "SEASON III", "stage": "WEEK 4", "region": "OCE" },
+  "teams": [
+    { "name": "NORTH", "short_name": "NOR", "colour": "#E0AF1B", "logo": "../../assets/season-iii-icons/club-03.png" }
+  ],
+  "players": [
+    { "name": "PLAYER A", "username": "player_a", "team": "NORTH", "subject": "../../src/gfx/templates/classic_matchcard_v1/assets/subject-left.png", "scale": 0.92, "offset": [0.03, 0] }
+  ],
+  "palette": { "background": "#F6F1E4", "surface": "#E4DAB9", "ink": "#15130D", "primary": "#C9970D", "secondary": "#66552D" },
+  "copy": {
+    "eyebrow": "PLAYER OF THE WEEK",
+    "headline": "PLAYER A",
+    "subheadline": "NORTH / OUTSIDE HITTER",
+    "editorial_lines": ["Week 4 selection."],
+    "footer": "AVL SEASON III"
+  },
+  "layout": { "preset": "player_spotlight", "headline_scale": 1.08, "show_team_rows": false },
+  "typography": {
+    "fonts": { "headline": "../../assets/channel-headers/Montserrat-Bold.ttf", "body": "../../assets/sheet-fonts/Tomorrow-Regular.ttf" },
+    "sizes": { "headline": 310, "subheadline": 68, "body": 42, "label": 31 }
+  },
+  "effects": { "enabled": true, "preset": "print_texture", "stack": [] },
+  "output": { "width": 3840, "height": 2160, "preview_scale": 0.25, "format": "png", "quality": 96 }
+}

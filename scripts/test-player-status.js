@@ -1,0 +1,74 @@
+process.env.AVL_S5_SPREADSHEET_ID = "test-sheet";
+process.env.S5_TEAMS_GID = "102";
+process.env.S5_APPLICATIONS_GID = "101";
+const assert = require('assert/strict');
+const { requiresRosterConsent, seasonConsentUpdates, playerSheetStyle, COLORS, discordStatusSnapshot } = require('../src/player-status');
+const { resultBuilderMatchSetupRoster, rosterMembershipMutationPolicyError } = require('../src/bot');
+const { countryRoleOrderPlan } = require('../src/country-role-order');
+const { reconcileTransactionHelper, TRANSACTION_HELP } = require('../src/transaction-helper');
+const { planSeasonFiveTransition } = require('../src/season-five-transition');
+const { syncSeasonFiveTeamApplications, slotAnchor } = require('../src/season-five');
+const person = { id: 'p', discord_id: 'u', roblox_username: 'Player', requires_roster_add_consent: true, last_self_removed_at: '2026-08-01' };
+const membership = { id:'m', person_id:'p', season_id:'s5', team_id:'team', status:'active', roster_slot:3 };
+const data = { season:{ id:'s5', started_at:'2026-10-08' }, state:{transactions_open:true}, people:[person], transactions:[], rosterMemberships:[membership], teams:[], seasonTeams:[] };
+assert.equal(requiresRosterConsent(data, person), false, 'previous-season consent resets');
+assert.equal(requiresRosterConsent(data, {...person,last_self_removed_at:'2026-10-14'}), true, 'post-opening removal survives deployment');
+data.transactions.push({person_id:'p',season_id:'s5',action:'self_remove',status:'approved'});
+assert.equal(requiresRosterConsent(data, person), true, 'current-season transaction proves consent is required');
+assert.equal(requiresRosterConsent({...data,season:{id:'s6',started_at:'2027-01-01'}}, {...person,roster_consent_season_id:'s5'}), false);
+const updates=seasonConsentUpdates(data);assert.equal(updates[0].requires_roster_add_consent,true);
+assert.deepEqual(seasonConsentUpdates({...data,people:updates}),[], 'scoping migration is idempotent');
+const transition=planSeasonFiveTransition({season:{id:'s4'},state:{},people:[person],transactions:[],season_teams:[],roster_memberships:[]},'2026-10-08');
+assert.equal(transition.documents.people[0].requires_roster_add_consent,false);
+assert.equal(transition.documents.people[0].last_self_removed_at,'2026-08-01');
+const member=(roles=[])=>({id:'u',roles:{cache:new Map(roles.map(name=>[name,{id:name,name}]))}});
+assert.deepEqual(playerSheetStyle(data,membership,person,null),{textColor:COLORS.absent,backgroundColor:COLORS.background});
+assert.equal(playerSheetStyle(data,membership,person,member()).textColor,COLORS.normal);
+assert.equal(playerSheetStyle(data,membership,person,member(['Suspended'])).textColor,COLORS.suspended);
+assert.equal(playerSheetStyle(data,membership,person,member(['Roster Locked'])).backgroundColor,COLORS.locked);
+data.state={...data.state,...discordStatusSnapshot(new Map([['u',member(['Suspended','Roster Locked'])]]))};
+assert.deepEqual(resultBuilderMatchSetupRoster(data,{season_id:'s5'},'team'),{missing:[],usernames:[],suspended:['Player']});
+assert.match(rosterMembershipMutationPolicyError(data,'s5','p',membership,{...membership,status:'removed'}),/locked/i);
+assert.match(rosterMembershipMutationPolicyError({...data,rosterMemberships:[]},'s5','p',null,membership),/locked/i);
+assert.equal(playerSheetStyle(data,membership,person,member()).textColor,COLORS.normal,'fresh role removal clears red');
+assert.equal(playerSheetStyle(data,membership,person,member()).backgroundColor,COLORS.background,'fresh lock role removal clears highlight');
+data.state={transactions_open:true};
+assert.deepEqual(resultBuilderMatchSetupRoster(data,{season_id:'s5'},'team').usernames,['Player']);
+assert.equal(rosterMembershipMutationPolicyError(data,'s5','p',membership,{...membership,status:'removed'}),null);
+const roles=[{id:'everyone',position:0,name:'@everyone'},{id:'au',position:1,name:'🇦🇺'},{id:'other',position:2,name:'Timezone'},{id:'us',position:3,name:'🇺🇸'},{id:'top',position:4,name:'Moderator'}];
+const plan=countryRoleOrderPlan(roles);assert.deepEqual(plan.positions,[{id:'other',position:1},{id:'us',position:2},{id:'au',position:3}]);
+async function main(){
+  // Exercise the actual Sheets writer, including clearing prior status colours.
+  const grid=Array.from({length:63},()=>Array(84).fill(''));
+  for(let slot=1;slot<=18;slot++){const a=slotAnchor(slot);grid[a.row-1][a.col-1]=String(slot);grid[a.row+3][a.col-1]='C';grid[a.row+4][a.col-1]='VC';}
+  const writes=[], values=[];
+  const sheets={spreadsheets:{get:async()=>({data:{sheets:[{properties:{sheetId:1,title:'TEAM APPS',gridProperties:{rowCount:63,columnCount:84}}}]}}),
+    values:{get:async()=>({data:{values:grid}}),batchUpdate:async r=>values.push(r)},batchUpdate:async r=>writes.push(...r.requestBody.requests)}};
+  const cache=new Map([['u',member(['Suspended','Roster Locked'])]]);
+  const guild={members:{cache,fetch:async()=>cache.get('u')}};
+  const fixture={...data,teams:[{id:'team',name:'Test',brick_color:21,hex_color:'#ff0060'}],
+    seasonTeams:[{season_id:'s5',team_id:'team',status:'active',slot_number:1}]};
+  const nameFormat=()=>writes.find(r=>r.repeatCell?.range.startRowIndex===12 && r.repeatCell.range.startColumnIndex===10)?.repeatCell.cell.userEnteredFormat;
+  await syncSeasonFiveTeamApplications(fixture,guild,{sheets,resolveFlagImage:async()=> 'https://example.com/unknown.png'});
+  assert.deepEqual(nameFormat().textFormat.foregroundColor,{red:1,green:0,blue:0});
+  assert.deepEqual(nameFormat().backgroundColor,{red:69/255,green:60/255,blue:31/255});
+  writes.length=0;cache.set('u',member());
+  await syncSeasonFiveTeamApplications(fixture,guild,{sheets,resolveFlagImage:async()=> 'https://example.com/unknown.png'});
+  assert.deepEqual(nameFormat().textFormat.foregroundColor,{red:1,green:1,blue:1});
+  assert.deepEqual(nameFormat().backgroundColor,{red:30/255,green:30/255,blue:30/255});
+  writes.length=0;guild.members.fetch=async()=>{throw Object.assign(new Error('Unknown Member'),{code:10007})};
+  await syncSeasonFiveTeamApplications(fixture,guild,{sheets,resolveFlagImage:async()=> 'https://example.com/unknown.png'});
+  assert.deepEqual(nameFormat().textFormat.foregroundColor,{red:1,green:1,blue:0});
+  const previousWrites=values.length;guild.members.fetch=async()=>{throw new Error('Discord unavailable')};
+  await assert.rejects(syncSeasonFiveTeamApplications(fixture,guild,{sheets,resolveFlagImage:async()=> 'https://example.com/unknown.png'}),/Discord unavailable/);
+  assert.equal(values.length,previousWrites,'transient Discord failure must not publish a false absence');
+  let deleted=0,sent=0;
+  const messages=new Map([['4',{id:'4',webhookId:'h',content:TRANSACTION_HELP}],['5',{id:'5',webhookId:'other',content:TRANSACTION_HELP}]]);
+  const channel={id:'custom',messages:{fetch:async()=>messages}};
+  const webhook={id:'h',deleteMessage:async id=>{messages.delete(id);deleted++},send:async()=>sent++};
+  await reconcileTransactionHelper({channel,webhook,latestTransactionId:'0',enabled:false});
+  await reconcileTransactionHelper({channel,webhook,latestTransactionId:'0',enabled:false});
+  assert.equal(deleted,1);assert.equal(sent,0);assert(messages.has('5'));
+  console.log('Season consent, status restoration, lock enforcement, suspended team exclusions, flag ordering and custom helper cleanup tests passed.');
+}
+main().catch(e=>{console.error(e);process.exitCode=1});

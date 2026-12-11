@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "s4-league-logo",
+      "kind": "league_logo",
+      "season_id": "s4",
+      "path": "assets/season-iv/AVLS4_ICON.png"
+    },
+    {
+      "id": "s4-league-banner",
+      "kind": "banner",
+      "season_id": "s4",
+      "path": "assets/season-iv/AVL_S4_BANNER.png"
+    },
+    {
+      "id": "s4-qualifiers-r1",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "qualifiers",
+      "round_number": 1,
+      "path": "assets/season-iv/AVL_S4_Q_R1.png"
+    },
+    {
+      "id": "s4-qualifiers-r2",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "qualifiers",
+      "round_number": 2,
+      "path": "assets/season-iv/AVL_S4_Q_R2.png"
+    },
+    {
+      "id": "s4-qualifiers-r3",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "qualifiers",
+      "round_number": 3,
+      "path": "assets/season-iv/AVL_S4_Q_R3.png"
+    },
+    {
+      "id": "s4-playoffs-r1",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "playoffs",
+      "round_number": 1,
+      "path": "assets/season-iv/AVL_S4_P_R1.png"
+    },
+    {
+      "id": "s4-playoffs-r2",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "playoffs",
+      "round_number": 2,
+      "path": "assets/season-iv/AVL_S4_P_R2.png"
+    },
+    {
+      "id": "s4-playoffs-r3",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "playoffs",
+      "round_number": 3,
+      "path": "assets/season-iv/AVL_S4_P_R3.png"
+    },
+    {
+      "id": "s4-grand-final",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "grand_finals",
+      "round_number": 1,
+      "path": "assets/season-iv/AVL_S4_P_GF.png"
+    },
+    {
+      "id": "s4-bracket-reset",
+      "kind": "round_header",
+      "season_id": "s4",
+      "stage_type": "grand_finals",
+      "round_number": 2,
+      "path": "assets/season-iv/AVL_S4_P_BR.png"
+    },
+    {
+      "id": "s3-league-logo",
+      "kind": "league_logo",
+      "season_id": "s3",
+      "path": "assets/round headers/AVLS3_UPSIZE 2.png"
+    },
+    {
+      "id": "s3-league-banner",
+      "kind": "banner",
+      "season_id": "s3",
+      "path": "assets/round headers/AVL_S3_BANNER.png"
+    },
+    {
+      "id": "s4-editorial-reference",
+      "kind": "reference",
+      "season_id": "s4",
+      "path": "assets/season-iv/sample-club.png",
+      "tags": [
+        "editorial",
+        "composition"
+      ]
+    }
+  ]
+}

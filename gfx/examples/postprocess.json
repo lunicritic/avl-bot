@@ -1,0 +1,11 @@
+{
+  "postprocess_spec": {
+    "input": "REPLACE_WITH_RENDER_IMAGE_PATH",
+    "effects": [{ "type": "glow", "radius": 10, "amount": 0.2 }, { "type": "sharpen", "radius": 1.2, "amount": 0.6 }],
+    "layers": [
+      { "type": "image", "path": "REPLACE_WITH_LOCAL_LEAGUE_LOGO", "position": [880, 60], "size": [160, 160] },
+      { "type": "text", "text": "PLAYOFFS", "font": "REPLACE_WITH_LOCAL_TTF_OR_OTF", "font_size": 80, "position": [960, 900], "anchor": "mt", "colour": "#FFFFFF" }
+    ],
+    "format": "png"
+  }
+}

@@ -1,0 +1,292 @@
+[
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 10,
+        "content": "<@{{owner}}>"
+      },
+      {
+        "type": 17,
+        "accent_color": 6138879,
+        "components": [
+          {
+            "type": 9,
+            "components": [
+              {
+                "type": 10,
+                "content": "-# AVL Season V Team Applications\n## Step 1 — Team Name\n### What is your team name for AVL Season V?\nSeason V Theme: **{{theme}}**\n\n-# Enter your response in chat. Please ensure your team name is sensible and correlates with the theme for Season V."
+              }
+            ],
+            "accessory": {
+              "type": 11,
+              "media": {
+                "url": "attachment://avl-s5.png"
+              }
+            }
+          },
+          {
+            "type": 14
+          },
+          {
+            "type": 10,
+            "content": "-# *1-20 characters max*"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 4849587,
+        "components": [
+          {
+            "type": 10,
+            "content": "## Team Name Recorded!\nYour team name for Season V has been recorded as **{{name}}**.\n-# If you’d like to change it, press the Go Back button on the next prompt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 10,
+        "content": "<@{{owner}}>"
+      },
+      {
+        "type": 17,
+        "accent_color": 6138879,
+        "components": [
+          {
+            "type": 9,
+            "components": [
+              {
+                "type": 10,
+                "content": "-# AVL Season V Team Applications\n## Step 2 — Team Brickcolor\n### What is your Brickcolor?\nThis will set your team’s in-game Brickcolor for league matches.\n\n-# Enter your response in chat. Please ensure your Brickcolor is appropriate for your team."
+              }
+            ],
+            "accessory": {
+              "type": 11,
+              "media": {
+                "url": "attachment://avl-s5.png"
+              }
+            }
+          },
+          {
+            "type": 14
+          },
+          {
+            "type": 10,
+            "content": "-# Roblox Brickcolors: [View Here](<https://create.roblox.com/docs/reference/engine/datatypes/BrickColor>)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 4849587,
+        "components": [
+          {
+            "type": 10,
+            "content": "## Brickcolor Recorded!\nYour team’s Brickcolor for Season V has been recorded as **{{brickLabel}}**.\n-# If you’d like to change it, press the Go Back button on the next prompt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 10,
+        "content": "<@{{owner}}>"
+      },
+      {
+        "type": 17,
+        "accent_color": 6138879,
+        "components": [
+          {
+            "type": 9,
+            "components": [
+              {
+                "type": 10,
+                "content": "-# AVL Season V Team Applications\n## Step 3 — HEX Colour\n### What is your team’s HEX Colour?\nThis will set your team’s role colour and spreadsheet colour.\n\n-# Enter your response in chat. Please ensure your HEX colour is adjacent to your team’s Brickcolor.\n-# Alternatively, you are free to press the Skip button. This will designate your team’s Brickcolor as the HEX colour."
+              }
+            ],
+            "accessory": {
+              "type": 11,
+              "media": {
+                "url": "attachment://avl-s5.png"
+              }
+            }
+          },
+          {
+            "type": 14
+          },
+          {
+            "type": 10,
+            "content": "-# HEX Colour Picker: [View Here](<https://htmlcolorcodes.com/color-picker/>)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 4849587,
+        "components": [
+          {
+            "type": 10,
+            "content": "## HEX Colour Recorded!\nYour team’s HEX colour for Season V has been recorded as **{{hex}}**.\n-# If you’d like to change it, press the Go Back button on the next prompt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 4849587,
+        "components": [
+          {
+            "type": 10,
+            "content": "## HEX Colour Skipped!\nYour team’s HEX colour for Season V has been set to **{{hex}}** by default.\n-# If you’d like to change it, press the Go Back button on the next prompt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 10,
+        "content": "<@{{owner}}>"
+      },
+      {
+        "type": 17,
+        "accent_color": 6138879,
+        "components": [
+          {
+            "type": 9,
+            "components": [
+              {
+                "type": 10,
+                "content": "-# AVL Season V Team Applications\n## Step 4 — Team Logo\n### Upload your Team Logo for AVL Season V!\nThis will set your Season V team logo to be used in matchups, role icons, and AVL media.\n\n-# Upload the image in chat. Please ensure your Team Logo matches your team."
+              }
+            ],
+            "accessory": {
+              "type": 11,
+              "media": {
+                "url": "attachment://avl-s5.png"
+              }
+            }
+          },
+          {
+            "type": 14
+          },
+          {
+            "type": 10,
+            "content": "-# Recommended: 1:1 aspect ratio (square), PNG format"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 4849587,
+        "components": [
+          {
+            "type": 9,
+            "components": [
+              {
+                "type": 10,
+                "content": "## Team Icon Recorded!\nYour Team Logo for Season V has been recorded.\n-# If you’d like to change it, press the Go Back button on the next prompt."
+              }
+            ],
+            "accessory": {
+              "type": 11,
+              "media": {
+                "url": "{{icon}}"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "flags": 32768,
+    "components": [
+      {
+        "type": 10,
+        "content": "<@{{owner}}>"
+      },
+      {
+        "type": 17,
+        "accent_color": 6138879,
+        "components": [
+          {
+            "type": 9,
+            "components": [
+              {
+                "type": 10,
+                "content": "-# AVL Season V Team Applications\n# Finalise & Submit\n## Review and finalise team details before submitting\nOnce submitted, your team will be enrolled in [AVL Season V Spreadsheet > Team Applications](<https://example.invalid/configure/s5-public-sheet-url>), after which you can begin transacting players right away. Eligibility will be validated by Council to ensure team details are acceptable (name matches theme, team logo is appropriate)."
+              }
+            ],
+            "accessory": {
+              "type": 11,
+              "media": {
+                "url": "attachment://avl-s5.png"
+              }
+            }
+          },
+          {
+            "type": 14,
+            "spacing": 2
+          },
+          {
+            "type": 10,
+            "content": "### Team Details\nTeam Name: **{{name}}**\nBrickcolor: **{{brick}}**\nHEX Colour: **{{hex}}**\nIcon:"
+          },
+          {
+            "type": 12,
+            "items": [
+              {
+                "media": {
+                  "url": "{{icon}}"
+                }
+              }
+            ]
+          },
+          {
+            "type": 14,
+            "spacing": 2
+          },
+          {
+            "type": 10,
+            "content": "-# By submitting, you agree as Captain to follow all AVL league rules and guidelines, and understand that **you** are responsible for keeping up to date with the latest developments, managing your team, and scheduling with opponents adequately.\n\n-# Disbanding your team mid-season will result in being **Blacklisted from Captaincy**, as well as a **Season V Suspension**, with a bail of <:robux:10000613026147231> **500 Robux** to be eligible to play again. The bail will **not** cover the blacklist from captaincy (you cannot be transferred Captain for Season V). Disbanding before matchups are pulled will not incur a verdict."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,6992 @@
+{
+  "source": "Team registration layout",
+  "styles": [
+    {
+      "backgroundColor": {
+        "red": 0.078431375,
+        "green": 0.078431375,
+        "blue": 0.078431375
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 6,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.078431375,
+          "green": 0.078431375,
+          "blue": 0.078431375
+        }
+      }
+    },
+    {},
+    {
+      "backgroundColor": {
+        "red": 0.48235294,
+        "green": 0.18039216,
+        "blue": 0.18431373
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "BOTTOM",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.48235294,
+          "green": 0.18039216,
+          "blue": 0.18431373
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.48235294,
+        "green": 0.18039216,
+        "blue": 0.18431373
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.48235294,
+          "green": 0.18039216,
+          "blue": 0.18431373
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.48235294,
+        "green": 0.18039216,
+        "blue": 0.18431373
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "BOTTOM",
+      "wrapStrategy": "CLIP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.48235294,
+          "green": 0.18039216,
+          "blue": 0.18431373
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.48235294,
+        "green": 0.18039216,
+        "blue": 0.18431373
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "BOTTOM",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.48235294,
+          "green": 0.18039216,
+          "blue": 0.18431373
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.48235294,
+        "green": 0.18039216,
+        "blue": 0.18431373
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.48235294,
+            "green": 0.18039216,
+            "blue": 0.18431373
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.48235294,
+              "green": 0.18039216,
+              "blue": 0.18431373
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "TOP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 6,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.48235294,
+          "green": 0.18039216,
+          "blue": 0.18431373
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.78431374,
+          "green": 0.78431374,
+          "blue": 0.78431374
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.78431374,
+            "green": 0.78431374,
+            "blue": 0.78431374
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "wrapStrategy": "CLIP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Karla",
+        "fontSize": 10,
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "wrapStrategy": "CLIP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Karla",
+        "fontSize": 10,
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "wrapStrategy": "CLIP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Karla",
+        "fontSize": 10,
+        "bold": false,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.78431374,
+          "green": 0.78431374,
+          "blue": 0.78431374
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.78431374,
+            "green": 0.78431374,
+            "blue": 0.78431374
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "wrapStrategy": "CLIP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Karla",
+        "fontSize": 8,
+        "bold": false,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.19607843,
+            "green": 0.19607843,
+            "blue": 0.19607843
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.19607843,
+              "green": 0.19607843,
+              "blue": 0.19607843
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.11764706,
+        "green": 0.11764706,
+        "blue": 0.11764706
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.11764706,
+            "green": 0.11764706,
+            "blue": 0.11764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.11764706,
+              "green": 0.11764706,
+              "blue": 0.11764706
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.1764706,
+            "green": 0.1764706,
+            "blue": 0.1764706
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.1764706,
+              "green": 0.1764706,
+              "blue": 0.1764706
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.11764706,
+          "green": 0.11764706,
+          "blue": 0.11764706
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.078431375,
+        "green": 0.078431375,
+        "blue": 0.078431375
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.078431375,
+            "green": 0.078431375,
+            "blue": 0.078431375
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.078431375,
+              "green": 0.078431375,
+              "blue": 0.078431375
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.4,
+          "green": 0.4,
+          "blue": 0.4
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 6,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.4,
+            "green": 0.4,
+            "blue": 0.4
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.078431375,
+          "green": 0.078431375,
+          "blue": 0.078431375
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.10980392,
+        "green": 0.10980392,
+        "blue": 0.10980392
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "BOTTOM",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.10980392,
+          "green": 0.10980392,
+          "blue": 0.10980392
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.10980392,
+        "green": 0.10980392,
+        "blue": 0.10980392
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.10980392,
+          "green": 0.10980392,
+          "blue": 0.10980392
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.10980392,
+        "green": 0.10980392,
+        "blue": 0.10980392
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "BOTTOM",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.10980392,
+          "green": 0.10980392,
+          "blue": 0.10980392
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.10980392,
+        "green": 0.10980392,
+        "blue": 0.10980392
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "BOTTOM",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 14,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.10980392,
+          "green": 0.10980392,
+          "blue": 0.10980392
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.10980392,
+        "green": 0.10980392,
+        "blue": 0.10980392
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "TOP",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 6,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.10980392,
+          "green": 0.10980392,
+          "blue": 0.10980392
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.3529412,
+          "green": 0.3529412,
+          "blue": 0.3529412
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.3529412,
+            "green": 0.3529412,
+            "blue": 0.3529412
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Karla",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.3529412,
+          "green": 0.3529412,
+          "blue": 0.3529412
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.3529412,
+            "green": 0.3529412,
+            "blue": 0.3529412
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Karla",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "bottom": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Karla",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.3529412,
+          "green": 0.3529412,
+          "blue": 0.3529412
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.3529412,
+            "green": 0.3529412,
+            "blue": 0.3529412
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.47058824,
+          "green": 0.47058824,
+          "blue": 0.47058824
+        },
+        "fontFamily": "Montserrat",
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.47058824,
+            "green": 0.47058824,
+            "blue": 0.47058824
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 0.3529412,
+          "green": 0.3529412,
+          "blue": 0.3529412
+        },
+        "fontFamily": "Tomorrow",
+        "fontSize": 9,
+        "bold": true,
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.3529412,
+            "green": 0.3529412,
+            "blue": 0.3529412
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "DOTTED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "right": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    },
+    {
+      "backgroundColor": {
+        "red": 0.07450981,
+        "green": 0.07450981,
+        "blue": 0.07450981
+      },
+      "borders": {
+        "top": {
+          "style": "SOLID",
+          "width": 1,
+          "color": {
+            "red": 0.07450981,
+            "green": 0.07450981,
+            "blue": 0.07450981
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.07450981,
+              "green": 0.07450981,
+              "blue": 0.07450981
+            }
+          }
+        },
+        "bottom": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "left": {
+          "style": "DASHED",
+          "width": 1,
+          "color": {
+            "red": 0.12941177,
+            "green": 0.12941177,
+            "blue": 0.12941177
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.12941177,
+              "green": 0.12941177,
+              "blue": 0.12941177
+            }
+          }
+        },
+        "right": {
+          "style": "SOLID_MEDIUM",
+          "width": 2,
+          "color": {
+            "red": 0.10980392,
+            "green": 0.10980392,
+            "blue": 0.10980392
+          },
+          "colorStyle": {
+            "rgbColor": {
+              "red": 0.10980392,
+              "green": 0.10980392,
+              "blue": 0.10980392
+            }
+          }
+        }
+      },
+      "horizontalAlignment": "CENTER",
+      "verticalAlignment": "MIDDLE",
+      "textFormat": {
+        "foregroundColor": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "fontFamily": "Montserrat",
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1,
+            "blue": 1
+          }
+        }
+      },
+      "backgroundColorStyle": {
+        "rgbColor": {
+          "red": 0.07450981,
+          "green": 0.07450981,
+          "blue": 0.07450981
+        }
+      }
+    }
+  ],
+  "normal": [
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      5
+    ],
+    [
+      1,
+      1,
+      1,
+      6,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      7,
+      1,
+      8,
+      9,
+      9,
+      10,
+      11,
+      11,
+      12,
+      13,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      24,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      27,
+      1,
+      28,
+      29,
+      30,
+      26,
+      31,
+      32,
+      33,
+      34,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      35,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      15,
+      16,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      14,
+      1,
+      36,
+      37,
+      23,
+      26,
+      25,
+      20,
+      21,
+      22,
+      1
+    ],
+    [
+      38,
+      1,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      1
+    ]
+  ],
+  "dark": [
+    [
+      47,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      48,
+      49,
+      1,
+      50,
+      1,
+      1,
+      1,
+      1,
+      49,
+      1,
+      51
+    ],
+    [
+      1,
+      1,
+      1,
+      52,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      53,
+      1,
+      54,
+      55,
+      55,
+      55,
+      55,
+      55,
+      56,
+      57,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      61,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      64,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      66,
+      1,
+      67,
+      68,
+      68,
+      64,
+      68,
+      68,
+      69,
+      70,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      58,
+      1,
+      59,
+      60,
+      60,
+      65,
+      60,
+      60,
+      62,
+      63,
+      1
+    ],
+    [
+      71,
+      1,
+      72,
+      73,
+      73,
+      74,
+      73,
+      73,
+      75,
+      76,
+      1
+    ]
+  ]
+}

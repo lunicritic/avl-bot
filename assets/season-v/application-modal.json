@@ -1,0 +1,57 @@
+{
+  "title": "Team Application",
+  "custom_id": "s5app:modal:submit",
+  "components": [
+    {
+      "type": 18,
+      "label": "What is your team name?",
+      "component": {
+        "type": 4,
+        "custom_id": "name",
+        "style": 1,
+        "min_length": 1,
+        "max_length": 20,
+        "placeholder": "Must be between 1 and 20 characters"
+      },
+      "description": "The theme for Season V is Universities."
+    },
+    {
+      "type": 18,
+      "label": "What is your team’s BrickColor?",
+      "component": {
+        "type": 4,
+        "style": 1,
+        "custom_id": "brick",
+        "placeholder": "1004"
+      },
+      "description": "Enter your team’s BrickColor in the field below."
+    },
+    {
+      "type": 18,
+      "label": "What is your team’s HEX colour code?",
+      "component": {
+        "type": 4,
+        "style": 1,
+        "custom_id": "hex",
+        "placeholder": "#FF0000"
+      },
+      "description": "Enter your team’s HEX colour code in the field below. "
+    },
+    {
+      "type": 18,
+      "label": "Team Icon",
+      "component": {
+        "type": 19,
+        "custom_id": "icon",
+        "required": true,
+        "min_values": 1,
+        "max_values": 1
+      },
+      "description": "Upload your team icon to be used in league."
+    },
+    {
+      "type": 10,
+      "content": "By submitting this form, you understand that this is an OCE league, and as captain you agree to abide by all AVL rules and regulations.\n\nOnce you have submitted this form, your team will be created, after which you can begin transacting players right away."
+    }
+  ]
+}
