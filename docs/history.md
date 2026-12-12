@@ -1,32 +1,38 @@
 # AVL Bot development history
 
-AVL Bot started with Season III match schedules, announcements and reminders. This archive follows how it grew into the bot AVL published under MIT in December 2026. See the [public changelog](../CHANGELOG.md) for changes since release.
+AVL Bot started with Season III match schedules, announcements and reminders. This archive follows how it grew into the bot AVL published under MIT in December 2026. The final section also records league production changes through 12 December. See the [public changelog](../CHANGELOG.md) for public repository releases.
 
-**Browse by period** · [Season III and early Season IV](#season-iii-and-early-season-iv) · [All-Stars and Season IV](#all-stars-and-season-iv) · [Season V development](#season-v-development) · [Season V polish and automation](#season-v-polish-and-automation) · [Road to open source](#late-october-through-the-public-release)
+**Browse by period** · [Before All-Stars](#before-the-all-stars-changelogs) · [All-Stars and Season IV](#all-stars-and-season-iv) · [Season V development](#season-v-development) · [Season V polish and automation](#season-v-polish-and-automation) · [Late October through December](#late-october-through-december)
 
 Dates under each title refer to the development record. The deployment line gives the earliest matching Railway production record found. A direct match is tied to the archived commit or pull request merge. A later match contains the same commit or an equivalent patch. The timestamps show when Railway created the deployment records. They do not establish when the bot was ready to use. Times are in Brisbane (AEST). Some features were revised or retired later.
 
-## Season III and early Season IV
+## Before the All-Stars changelogs
 
-### The first match scheduler
+The earliest available source is the 23 April 2026 snapshot. It records a working Season III bot. This preface traces the available source through the first All-Stars changelog on 11 July.
 
-*23 April 2026 · Season III*
+### April 2026 · Season III
 
-The first recorded source snapshot already supported round previews, matchup publication, official claims and scheduled reminders. Staff could inspect a round before running commencement.
+The earliest saved source snapshot on 23 April already ran the match desk. Staff could preview and publish rounds, claim referee and media slots, post and edit results, and process captain-approved reschedules. Discord webhooks carried matchup posts and reminders. League data and message state were stored in local JSON.
 
-### From local JSON to PostgreSQL
+Source snapshots `ee7df7e`.
 
-*May 2026 · Season III*
+### May 2026 · Storage and scheduling
 
-- Added a PostgreSQL backend alongside JSON, with commands to initialize, import and export league records.
-- Started the scheduler independently during boot and improved recovery after temporary startup or background-write failures.
+PostgreSQL became an optional backend, with tools for moving league data between the database and JSON. The scheduler started independently during boot, with retries for startup failures and a fix for a growing background write loop.
 
-### Team registration and the All-Stars draft
+Source snapshots `8978e8d`, `8c8b642`, `b96f327`, `d24c130`.
 
-*June and early July 2026 · Season IV*
+### June 2026 · Season IV registration
 
-- Expanded team editing and roster transactions. Team roles began following roster changes, and league applications gained dedicated tickets.
-- Added All-Stars signup material, captain assignments and draft picks before the semi-final publication workflow.
+Season IV had its own registration, qualifiers and playoffs lifecycle, with Season III retained as history. Eight reusable Discord team roles supported captain and vice captain assignments, roster changes and an append-only transaction ledger. Captain application tickets, Council application logs, team branding, Google Sheets sync and ring checks were in place.
+
+Source snapshots `8e90f63`, `feb0f1e`, `3a72740`, `621264a`.
+
+### Early July 2026 · The All-Stars draft
+
+The bot already published signup panels, shortlisted captains, assigned leaders to East, West, South and North, and accepted draft picks from a Google Sheets pool. Draft picks updated the sheet, assigned a Discord role and posted the signing. The changelog opens on 11 July with the All-Stars semi-final release.
+
+Source snapshots `82f5f4f`, `eb566b6`, `7df8d05`, `52c4f60`.
 
 ## All-Stars and Season IV
 
@@ -1026,24 +1032,172 @@ Branch `main` · **Deployment** Production deployment recorded · 23 October 202
 
 Merged the [automatic channel introductions](#changelog-86) into the main branch. This entry records the integration of the same feature.
 
-## Late October through the public release
+## Late October through December
 
-### Application, match and staff tools
+These entries group related changes from the league’s production repository. The public project launched under MIT on 11 December with sample data and installation documentation. See the [public changelog](../CHANGELOG.md) for the public code release.
 
-*Late October 2026 · Season V*
+<a name="changelog-88"></a>
 
-- Added modal applications and routed older buttons to the current entry point. Improved player status, country flag persistence and pickup setup messages.
-- Updated recording descriptions and channel headers. Added channel-introduction review and extended the Discord assistant.
+### Roster eligibility and new-channel defaults
 
-### Maintenance and community features
+*27 October 2026 · AEST · #88*
 
-*November to early December 2026 · Season V*
+- Seasonal consent resets and player-status rules became part of roster operations. Country flags persist across departures and rejoins.
+- Channel introductions use simpler descriptions, and NeatQueue channels are excluded.
 
-- Retired the staff format-preview publisher. Improved league post recovery, championship role presentation and role-colour restoration after boost changes.
-- Added giveaways and participant views, updated member role handling, and refined transactions and team eligibility messages.
+Production PRs #89, #90, #91.
 
-### AVL Bot goes open source
+<a name="changelog-89"></a>
 
-*11 December 2026 · Public release*
+### Discord AI, pickup identity and introduction review
 
-Published the bot under the MIT License with sample data and installation-specific configuration. The public project starts with this release snapshot. Subsequent changes are recorded in the [public changelog](../CHANGELOG.md).
+*28 October 2026 – 29 October 2026 · AEST · #89*
+
+- Added a Discord assistant that can inspect the deployed repository. Responses moved to standalone messages with link previews suppressed.
+- Pickup accounts refresh against current identity data. Staff can review and revise new-channel introductions before publication.
+
+Production PRs #92, #93, #94, #95.
+
+<a name="changelog-90"></a>
+
+### AI routing, ring histories and season banners
+
+*29 October 2026 – 30 October 2026 · AEST · #90*
+
+- The assistant gained adaptive model selection, escalation, shared tools and interactive controls.
+- Troll ring histories now split into readable embeds with a consistent first-card identity and continuation thumbnails.
+- Channel introductions can be followed by the season banner. Updates channels retain their own presentation.
+
+Production PRs #96, #97, #98, #99, #100, #101.
+
+<a name="changelog-91"></a>
+
+### Season V application modal and recording descriptions
+
+*30 October 2026 · AEST · #91*
+
+- The Apply button opens a modal for team name, BrickColor, HEX colour and a required icon. Older application buttons route into the modal too.
+- An owner captain can preview application notifications. Season V YouTube descriptions use the revised links and formatting.
+
+Production PRs #102, #103, #104, #105.
+
+<a name="changelog-92"></a>
+
+### Season banners, trophies and role colour recovery
+
+*3 November 2026 – 14 November 2026 · AEST · #92*
+
+- Added the Season III banner to Bot Updates and made trophy names follow role-icon availability.
+- Hardened permissions and post recovery. Season V sheet reconciliation ignores JSON key order so equivalent records do not trigger spurious changes.
+- Backed up original role colours so they can be restored when boosts expire.
+
+Production PRs #106, #109, #110, #111.
+
+<a name="changelog-93"></a>
+
+### Giveaways and roster tools
+
+*8 December 2026 · AEST · #93*
+
+- AVL took over Carl-bot’s reaction roles, sticky role handling and giveaways. Staff can view giveaway participants.
+- Roster transactions became quicker and the revised Discord workflows kept track of the relevant team and player state.
+
+Production PRs #112, #113.
+
+<a name="changelog-94"></a>
+
+### Eligibility, captain transfers and disbandment
+
+*11 December 2026 · AEST · #94*
+
+- Eligibility embeds show the live roster count, Council name approval and an entry button. Transaction, profile and sheet links use regular link styling.
+- Vice Captain appointments can be made directly. Captain transfer decisions edit the original request. Disbandment uses an embed and a temporary team-role ping.
+
+Production PRs #114, #115.
+
+<a name="changelog-95"></a>
+
+### League permissions and production data
+
+*10 December 2026 – 11 December 2026 · AEST · #95*
+
+- Tightened Discord command and button permissions, protected private match delivery and checked self-service roles at the point of assignment.
+- Removed production dependence on starter data and made spreadsheet writes use explicit literal values and formulas.
+
+Production commits `f522ef9`, `6d46cc3`, `8924efa`.
+
+<a name="changelog-96"></a>
+
+### Captain and Vice Captain team edits
+
+*12 December 2026 · AEST · #96*
+
+- `/avlteamedit` lets leadership edit their own team without selecting it. Changes appear provisionally in Discord and Sheets and are sent to staff for review.
+- Staff can approve or restore the previous details. Either team leader can revoke a pending edit. Council uses `/avlforceedit` for direct changes.
+- Public transaction embeds identify the fields that changed and preserve the original request.
+
+Production PRs #116, #117.
+
+<a name="changelog-97"></a>
+
+### Higher-resolution transaction thumbnails
+
+*12 December 2026 · AEST · #97*
+
+- Transaction embeds began using higher-resolution Roblox headshots. This version uploaded the image with the transaction message. The 12 December archive fix later moved those files to `#assets`.
+
+Production PRs #118.
+
+<a name="changelog-98"></a>
+
+### Application updates in Discord
+
+*12 December 2026 · AEST · #98*
+
+- Submitted and rejected applications in `#application-updates` now share the same author, team fields and submitter footer. The sidebar is green for submissions and red for rejections, with a list of issues to fix.
+- The author uses hosted Season V artwork. Team thumbnails and footer avatars remain embedded. Application logs in other channels retain their own history.
+
+Production PRs #119, #120, #121.
+
+<a name="changelog-99"></a>
+
+### Disband reliability and the release workflow
+
+*12 December 2026 · AEST · #99*
+
+- Fixed the roster formatting error in both disband commands. The bot confirms the committed change and retries Discord cleanup when necessary.
+- Documented the default path from a requested change through testing, merge, deployment and live verification.
+
+Production PRs #122, #123.
+
+<a name="changelog-100"></a>
+
+### Visible entry controls and ten Season V team slots
+
+*12 December 2026 · AEST · #100*
+
+- Repaired missing entry buttons and kept the enrolled slot visible after entry. Captains can enroll into the two added TEAMS slots, 9 and 10.
+- Updated application and launch embeds and aligned the first-round check with the ten-team capacity. Role icon sync now keeps the signature on Discord image URLs.
+
+Production PRs #124, #125.
+
+<a name="changelog-101"></a>
+
+### Automatic border roles for members
+
+*12 December 2026 · AEST · #101*
+
+- The five border roles are assigned to human members on join and restored if removed. Discord bots are excluded and existing bot borders were removed.
+- The reconciliation worker uses Gateway role and channel updates to keep processing through Discord’s channel-list rate limits.
+
+Production PRs #126, #127.
+
+<a name="changelog-102"></a>
+
+### Transaction images archived in assets
+
+*12 December 2026 · AEST · #102*
+
+- New transaction messages reference headshots from `#assets` for the embed thumbnail. Seven affected posts were cleaned up in place and their existing thumbnails were preserved.
+
+Production PRs #128.
