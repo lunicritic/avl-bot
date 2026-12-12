@@ -8,31 +8,90 @@ Dates under each title refer to the development record. The deployment line give
 
 ## Before the All-Stars changelogs
 
-The earliest available source is the 23 April 2026 snapshot. It records a working Season III bot. This preface traces the available source through the first All-Stars changelog on 11 July.
+The first surviving source snapshot, dated 23 April 2026, already shows a working Season III match bot. These features describe how it developed before the changelog series opened with the All-Stars semi-finals on 11 July.
 
-### April 2026 · Season III
+### Match schedules and round announcements
+Match scheduling and Discord publication were already present in the first saved April snapshot.
 
-The earliest saved source snapshot on 23 April already ran the match desk. Staff could preview and publish rounds, claim referee and media slots, post and edit results, and process captain-approved reschedules. Discord webhooks carried matchup posts and reminders. League data and message state were stored in local JSON.
+- Preview a round with `/preview` in the formatting channel before it goes public.
+- Publish a full round with `/commence`, or target an individual match when releasing part of a round.
+- Publish or update the matchup block in `#league-matchups` and share the round header in the relevant updates, reminders, results, Pick’em and reschedule channels.
+- Keep fixture announcements, staffing, results and reschedules tied to the same match ID.
+- Refresh tracked matchup posts when the schedule changes. The season-finalization tools could turn team mentions in tracked posts into plain team names.
 
-Source snapshots `ee7df7e`.
+### Officials and reminders
+- Claim or give up match assignments with `/claim` and `/unclaim`.
+- Apply the league’s referee and media role limits when members claim assignments.
+- Track staffing slots separately from the fixture itself, so officials and media can see who is assigned.
+- Post the day-of schedule reminder at **7:00 AM Brisbane time**.
+- Post the one-hour reminder relative to the current scheduled start time.
+- Catch up on due reminders with `/refresh`.
 
-### May 2026 · Storage and scheduling
+### Rescheduling and Council overrides
+- Start a captain reschedule request with `/reschedule` using Brisbane date and time.
+- Give authorized team leaders **Accept**, **Deny** and **Revoke** controls on the request.
+- Save the request and its outcome with the match.
+- Let Council set a new time with `/forcesched` without waiting for captain approval.
+- Cancel outstanding reschedule requests and clear match personnel when a replacement time is accepted or forced.
+- Refresh posted fixtures after schedule corrections and keep staff assignments when a sheet refresh does not reschedule the game.
 
-PostgreSQL became an optional backend, with tools for moving league data between the database and JSON. The scheduler started independently during boot, with retries for startup failures and a fix for a growing background write loop.
+### Results and playoff progression
+- Publish a formatted match result with `/results` and correct an existing post with `/resultsedit`.
+- Block results before the scheduled start and prevent duplicate submissions.
+- Validate best-of-three and best-of-five set scores, including the two-point margin and the 15-point deciding set in best-of-five.
+- Record winning and losing MVPs and check that each belongs to the corresponding team.
+- Record quotes, the main referee, side referees, recorder and streamer with the result.
+- Generate playoff matchups and address the Grand Final and possible bracket reset as playoff rounds.
+- Use `/refresh` to pick up generated playoff matchups and update their tracked posts.
 
-Source snapshots `8978e8d`, `8c8b642`, `b96f327`, `d24c130`.
+### Season IV registration and application tickets
+The transition to Season IV kept Season III’s fixtures, results, teams and transactions in the archive. Current commands used Season IV records.
 
-### June 2026 · Season IV registration
+- Run registration, qualifiers and playoffs as stages under the Season IV competition.
+- Give Council the ability to publish the application panel with `/sendapp` and enable or disable **Apply** with `/setapp`.
+- Open one private application channel per applicant, with the Season IV banner, instructions and a **Close Application** button.
+- Give the applicant, bot and authorized staff access to the ticket.
+- Record who opened each application, its number, channel, status and open and close times.
+- Let Council filter the application log with `/s4applogs`, including open tickets that predated the log.
 
-Season IV had its own registration, qualifiers and playoffs lifecycle, with Season III retained as history. Eight reusable Discord team roles supported captain and vice captain assignments, roster changes and an append-only transaction ledger. Captain application tickets, Council application logs, team branding, Google Sheets sync and ring checks were in place.
+### Team roles, leadership and branding
+- Create a Season IV team with `/cteam`, name its captain and claim one of eight reusable Discord slot roles.
+- Keep Captain and Vice Captain responsibilities tied to the current team and leadership roles.
+- Use `/setcaptains` to reassign leadership, update roster slots and refresh the permissions on future captain requests.
+- View the active teams and their details with `/teamlist` and `/teaminfo` and set individual team-view preferences with `/teamignore`.
+- Give teams a name, BrickColor, HEX colour, icon and Discord role.
+- Keep team icons available in embeds. Council could enable Discord role icons with `/avlbooststatus` when the server supported them.
+- Transfer captaincy, update team details and disband through the team commands available at the time.
 
-Source snapshots `8e90f63`, `feb0f1e`, `3a72740`, `621264a`.
+### Roster moves and the transaction ledger
+- Let captains make bulk roster additions and removals using `/transaction`.
+- Cap Season IV rosters at 13 positions, including **C** and **VC**.
+- Keep one active membership per player per season. A transfer closes the old membership and opens a new one.
+- Update Discord team roles when players join, transfer or leave.
+- Give Council `/roster` tools for repairs and overrides.
+- Keep the original roster and transaction history and expose it through the read-only `/transactions` viewer.
+- Resolve verified Roblox accounts through Bloxlink where configured, with usernames and avatar busts in transaction embeds.
+- Support self-removal for non-captains, username updates and new team icons.
 
-### Early July 2026 · The All-Stars draft
+### Google Sheets, storage and recovery
+- Maintain league documents for seasons, teams, people, roster memberships, fixtures, assignments, results, requests, rings and Discord publication state.
+- Start with local JSON, then support PostgreSQL from May with database setup, JSON import and backup export tools.
+- Start the scheduler independently during boot, retry transient startup failures and limit growth in the background write loop.
+- Use stored message references and reminder state to update tracked posts.
+- Synchronize team and roster information with the league spreadsheet and import draft data from the All-Stars sheet.
+- Allow Council to set the bot’s status and presence from Discord.
 
-The bot already published signup panels, shortlisted captains, assigned leaders to East, West, South and North, and accepted draft picks from a Google Sheets pool. Draft picks updated the sheet, assigned a Discord role and posted the signing. The changelog opens on 11 July with the All-Stars semi-final release.
+### Ring checks and the All-Stars draft
+By early July the signup and draft workflow already existed. The first changelog on 11 July covers the next step, the All-Stars semi-final release.
 
-Source snapshots `82f5f4f`, `eb566b6`, `7df8d05`, `52c4f60`.
+- Respond to the exact `ring check` phrase in configured channels with a role-linked OCE ring count and a Roblox portrait when the account is available.
+- Publish captain and player signup panels for the OCE Draft Tournament.
+- Let authorized staff view captain-shortlist applicants and inspect the draft pool and its grid positions.
+- Assign the East, West, South and North captains in Sheets, grant their team roles and mark their draft entries unavailable.
+- Use `/drafting` to start or close drafting and update signup availability.
+- Draft a player from their signup-grid position with `/draft`, update the team sheet, grant the team role and post the signing.
+
+Source snapshots `ee7df7e`, `8978e8d`, `8c8b642`, `d24c130`, `8e90f63`, `feb0f1e`, `621264a`, `82f5f4f`, `7df8d05` and `52c4f60`.
 
 ## All-Stars and Season IV
 
@@ -1127,77 +1186,38 @@ Production PRs #114, #115.
 Production commits `f522ef9`, `6d46cc3`, `8924efa`.
 
 <a name="changelog-96"></a>
+<a name="changelog-97"></a>
+<a name="changelog-98"></a>
+<a name="changelog-99"></a>
+<a name="changelog-100"></a>
+<a name="changelog-101"></a>
+<a name="changelog-102"></a>
 
-### Captain and Vice Captain team edits
+### 12 December · Season V changes
 
 *12 December 2026 · AEST · #96*
 
-- `/avlteamedit` lets leadership edit their own team without selecting it. Changes appear provisionally in Discord and Sheets and are sent to staff for review.
-- Staff can approve or restore the previous details. Either team leader can revoke a pending edit. Council uses `/avlforceedit` for direct changes.
-- Public transaction embeds identify the fields that changed and preserve the original request.
+lunicritic has pushed **10 new changes** to the AVL bot, regarding Season V team management, applications, transactions and member roles.
+#### Changes
+**Team edits and approvals**
+- Captains and Vice Captains can use `/avlteamedit` to change their own team’s name, BrickColor, HEX colour or icon. Changes show provisionally in Discord and Sheets while staff review them.
+- Either team leader can revoke a pending request. If staff reject it, the bot restores the previous details. Council can make direct changes with `/avlforceedit`.
+- Public edit embeds show the fields that changed. Role icon sync preserves the signed image URL so approved icon changes can finish.
 
-Production PRs #116, #117.
+**Applications and enrollment**
+- The public **Team Applications** panel is a plain Discord message with its **Apply** button. Submitted and rejected logs in `#application-updates` use matching embeds with green or red sidebars, footer avatars and rejection reasons where applicable.
+- Eligible captains get an **Enter Season V** button. After enrollment, the prompt displays the team’s slot with **Enrolled in Season V**.
+- Slots **9 and 10** are supported across enrollment, the TEAMS sheet and the first-round readiness check.
 
-<a name="changelog-97"></a>
+**Transactions and disbandment**
+- Transaction embeds use higher-resolution Roblox headshots hosted in `#assets`. The bot removed standalone files from seven affected posts and kept the thumbnails in place.
+- Both disband commands now finish roster formatting correctly. Discord cleanup retries after the disband is saved, and the confirmation follows the saved change.
 
-### Higher-resolution transaction thumbnails
+**Member roles and releases**
+- Human members receive all five border roles automatically, and the bot restores missing borders. Existing borders were removed from Discord bot accounts.
+- The repository now defaults to testing, merging, deploying and verifying requested bot changes in production.
 
-*12 December 2026 · AEST · #97*
+#### What this means for you
+Team leaders can manage edits and enter Season V through the current controls. The league can take up to ten teams, and transaction thumbnails stay inside their embeds.
 
-- Transaction embeds began using higher-resolution Roblox headshots. This version uploaded the image with the transaction message. The 12 December archive fix later moved those files to `#assets`.
-
-Production PRs #118.
-
-<a name="changelog-98"></a>
-
-### Application updates in Discord
-
-*12 December 2026 · AEST · #98*
-
-- Submitted and rejected applications in `#application-updates` now share the same author, team fields and submitter footer. The sidebar is green for submissions and red for rejections, with a list of issues to fix.
-- The author uses hosted Season V artwork. Team thumbnails and footer avatars remain embedded. Application logs in other channels retain their own history.
-
-Production PRs #119, #120, #121.
-
-<a name="changelog-99"></a>
-
-### Disband reliability and the release workflow
-
-*12 December 2026 · AEST · #99*
-
-- Fixed the roster formatting error in both disband commands. The bot confirms the committed change and retries Discord cleanup when necessary.
-- Documented the default path from a requested change through testing, merge, deployment and live verification.
-
-Production PRs #122, #123.
-
-<a name="changelog-100"></a>
-
-### Visible entry controls and ten Season V team slots
-
-*12 December 2026 · AEST · #100*
-
-- Repaired missing entry buttons and kept the enrolled slot visible after entry. Captains can enroll into the two added TEAMS slots, 9 and 10.
-- Updated application and launch embeds and aligned the first-round check with the ten-team capacity. Role icon sync now keeps the signature on Discord image URLs.
-
-Production PRs #124, #125.
-
-<a name="changelog-101"></a>
-
-### Automatic border roles for members
-
-*12 December 2026 · AEST · #101*
-
-- The five border roles are assigned to human members on join and restored if removed. Discord bots are excluded and existing bot borders were removed.
-- The reconciliation worker uses Gateway role and channel updates to keep processing through Discord’s channel-list rate limits.
-
-Production PRs #126, #127.
-
-<a name="changelog-102"></a>
-
-### Transaction images archived in assets
-
-*12 December 2026 · AEST · #102*
-
-- New transaction messages reference headshots from `#assets` for the embed thumbnail. Seven affected posts were cleaned up in place and their existing thumbnails were preserved.
-
-Production PRs #128.
+Production PRs #116–129.
