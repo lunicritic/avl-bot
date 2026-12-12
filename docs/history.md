@@ -1,547 +1,875 @@
 # AVL Bot development history
 
-This retrospective covers the original AVL bot from April to December 2026. See the [changelog](../CHANGELOG.md) for changes to the public project.
+AVL Bot started with Season III match schedules, announcements and reminders. This archive follows how it grew into the bot AVL published under MIT in December 2026. See the [public changelog](../CHANGELOG.md) for changes since release.
 
-The numbered headings preserve the original Discord draft numbers. Their dates are branch or pull request record dates. The archive describes documented development. It does not establish a live deployment date for every change. Some workflows were revised or retired.
+**Browse by period** · [Season III and early Season IV](#season-iii-and-early-season-iv) · [All-Stars and Season IV](#all-stars-and-season-iv) · [Season V development](#season-v-development) · [Season V polish and automation](#season-v-polish-and-automation) · [Road to open source](#late-october-through-the-public-release)
+
+Dates refer to the development record. Some features were revised or retired later. Branch and pull request dates do not establish when a change went live on AVL.
 
 ## Season III and early Season IV
 
-- **23 April 2026 — First recorded source snapshot.** The bot already handled schedules, matchup posts, previews, officials, and reminders.
-- **May 2026 — Persistence and recovery.** PostgreSQL support was added alongside JSON storage, followed by database import/export and startup and background-write fixes.
-- **June 2026 — Season IV registration and rosters.** Team and roster commands expanded, team roles began following roster changes, and applications used dedicated tickets.
-- **Early July 2026 — All-Stars preparation.** Signup, draft and captain controls preceded the first recorded All-Stars pull request.
+### The first match scheduler
+
+*23 April 2026 · Season III*
+
+The first recorded source snapshot already supported round previews, matchup publication, official claims and scheduled reminders. Staff could inspect a round before running commencement.
+
+### From local JSON to PostgreSQL
+
+*May 2026 · Season III*
+
+- Added a PostgreSQL backend alongside JSON, with commands to initialize, import and export league records.
+- Started the scheduler independently during boot and improved recovery after temporary startup or background-write failures.
+
+### Team registration and the All-Stars draft
+
+*June and early July 2026 · Season IV*
+
+- Expanded team editing and roster transactions. Team roles began following roster changes, and league applications gained dedicated tickets.
+- Added All-Stars signup material, captain assignments and draft picks before the semi-final publication workflow.
 
 ## All-Stars and Season IV
 
-### Changelog 01
+<a name="changelog-01"></a>
 
-**All-Stars semi-finals** · 11 July 2026
+### All-Stars semi-finals
 
-Added scheduled semi-final announcements, Pick’em polls, reminders and match administration.
+*11 July 2026 · All-Stars · AVL Season IV · #01*
 
-### Changelog 02
+- Scheduled a single announcement block for the OCE semi-finals with matchups, prizes and Pick’em artwork.
+- Added single-choice Pick’em polls and two reminders before each match, one at 60 minutes and one at 10 minutes.
+- Included All-Stars in official claims, results and reschedules. Saved publication records let interrupted posts resume.
 
-**All-Stars schedule updates** · 11 July 2026
+<a name="changelog-02"></a>
 
-Used current match times for polls and refreshed announcements after rescheduling.
+### All-Stars schedule updates
 
-### Changelog 03
+*11 July 2026 · All-Stars · AVL Season IV · #02*
 
-**All-Stars finals** · 18 July 2026
+- Left unchanged headers and artwork in place on refresh.
+- Opened Pick’em polls eight hours before the scheduled match and closed them at match start.
+- When a match moved, refreshed its announcements and replaced its poll for the new time.
 
-Added finals matchups, round presentation and previews.
+<a name="changelog-03"></a>
 
-### Changelog 04
+### All-Stars finals
 
-**Finals release controls** · 18 July 2026
+*18 July 2026 · All-Stars · AVL Season IV · #03*
 
-Separated preparing the finals announcement from releasing it.
+- Added West vs North as a best-of-three and East vs South as a best-of-five, with a finals header and preview.
+- Matchups, results, reminders and Pick'ems now use the revised compact presentation, including VS., simplified official listings and result information at the bottom.
+- Council can attach VODs and statistics to results, with VOD posts linked back to the match result.
+- Claim handling has been adjusted to protect assignments when several officials claim at the same time.
 
-### Changelog 05
+<a name="changelog-04"></a>
 
-**Finals rescheduling copy** · 18 July 2026
+### Finals release controls
 
-Simplified the rescheduling instructions in finals posts.
+*18 July 2026 · All-Stars · AVL Season IV · #04*
 
-### Changelog 06
+- Council can now use `/allstarspreview` and `/allstarsfinals` to preview and release the Finals block.
+- Finals polls and reminders will remain inactive until the release is explicitly triggered.
+- The release uses the corrected artwork and the 4:00 PM / 4:30 PM GMT+10 match schedule, with saved release records retained until the operation succeeds.
 
-**VOD publication check** · 18 July 2026
+<a name="changelog-05"></a>
 
-Checked how match recordings were published through the bot.
+### Finals rescheduling copy
 
-### Changelog 07
+*18 July 2026 · All-Stars · AVL Season IV · #05*
 
-**Results credits** · 19 July 2026
+The extra All-Stars-specific rescheduling bullet has been removed from the Finals footer. The standard rescheduling information remains.
 
-Allowed match results to credit eligible Discord users more flexibly.
+<a name="changelog-06"></a>
 
-### Changelog 08
+### VOD publication check
 
-**Roster transaction cleanup** · 23 July 2026
+*18 July 2026 · AVL Season IV · #06*
 
-Cleaned up historical transaction displays and tightened captain transfer protections.
+Added checks to the recording publication workflow for match selection, recorder credits, video URLs and the configured delivery destination.
 
-### Changelog 09
+<a name="changelog-07"></a>
 
-**Team role colours** · 24 July 2026
+### Results credits
 
-Added maintenance for team role colours.
+*19 July 2026 · AVL Season IV · #07*
 
-### Changelog 10
+- `/results` and `/resultsedit` now accept user mentions or Discord user references for result credits, including users who are no longer in the server or are not linked to a league profile.
+- Team, Referee and Media roles are no longer required for the person being credited. Permissions for the person submitting the result still apply.
 
-**All-Stars closeout** · 24 July 2026
+<a name="changelog-08"></a>
 
-Retired completed event controls and introduced season Pick’em tallying.
+### Roster transaction cleanup
 
-### Changelog 11
+*23 July 2026 · AVL Season IV · #08*
 
-**Pick’em tally command** · 24 July 2026
+- Targeted historical transaction records and their pending states have been cleaned up, with missing old messages handled without stopping the repair.
+- Captains cannot be recruited by another team through ordinary transaction requests. The restriction is checked again when a pending request is accepted.
 
-Moved tallying into the league maintenance workflow.
+<a name="changelog-09"></a>
 
-### Changelog 12
+### Team role colours
 
-**Transaction windows** · 24 July 2026
+*24 July 2026 · AVL Season IV · #09*
 
-Added a shared open or closed state for roster transactions.
+- `/customupdate` now reads team colours from the visible TEAMS spreadsheet backgrounds and applies them to editable team roles.
+- The separate `/refresh` and `/sheetsync` commands have been removed from this workflow. Placeholder and uneditable roles are skipped.
 
-### Changelog 13
+<a name="changelog-10"></a>
 
-**Team slots and player consent** · 04 August 2026
+### All-Stars closeout
 
-Added a ninth slot and a consent step for returning after self-removal.
+*24 July 2026 · All-Stars · AVL Season IV · #10*
 
-### Changelog 14
+- All-Stars-specific commands, controls and scheduled work have been retired from the active bot workflow.
+- `/tallypickems` has been added to count correct saved votes for current-season league matches and display the leaderboard from most to least correct picks.
 
-**Season IV slot count** · 04 August 2026
+<a name="changelog-11"></a>
 
-Removed the temporary ninth slot.
+### Pick’em tally command
 
-### Changelog 15
+*24 July 2026 · AVL Season IV · #11*
 
-**Qualifier results and publication** · 16 August 2026
+The Pick'em leaderboard has been moved into `/customupdate`, using saved votes and recorded match winners. The standalone `/tallypickems` command has been removed.
 
-Kept qualifier sheets and publication queues in step with results.
+<a name="changelog-12"></a>
 
-### Changelog 16
+### Transaction windows
 
-**YouTube descriptions** · 18 August 2026
+*24 July 2026 · AVL Season IV · #12*
 
-Generated titles and descriptions for match recordings.
+- Council can now set `/transactions status:Open|Closed`, with the selected state kept across bot restarts.
+- Closed transactions block ordinary roster changes and pending acceptances. Requests can still be denied, revoked or cancelled.
 
-### Changelog 17
+<a name="changelog-13"></a>
 
-**Qualifier spreadsheet previews** · 19 August 2026
+### Team slots and player consent
 
-Read upcoming qualifier matchups for preview.
+*04 August 2026 · AVL Season IV · #13*
 
-### Changelog 18
+- A ninth Season IV team slot has been added to the role and spreadsheet configuration.
+- Players who confirm their own removal from a team will require a targeted Accept / Deny invitation before being added again.
+- These invitations expire after 24 hours and can be revoked by the requesting team's authorised Captain or Vice Captain.
 
-**Team emoji refresh** · 19 August 2026
+<a name="changelog-14"></a>
 
-Updated existing league posts when a team's emoji changed.
+### Season IV slot count
 
-### Changelog 19
+*04 August 2026 · AVL Season IV · #14*
 
-**Captain display reconciliation** · 19 August 2026
+The ninth team slot has been removed, restoring the Season IV configuration to 8 teams. The self-removal consent system remains in place.
 
-Refreshed captain and vice captain information on live matchup cards.
+<a name="changelog-15"></a>
 
-### Changelog 20
+### Qualifier results and publication
 
-**Member lookup reliability** · 19 August 2026
+*16 August 2026 · AVL Season IV · #15*
 
-Improved how the captain display handles current member information.
+- Qualifier results now synchronise set scores and their colours to the spreadsheet, with missing final official positions recorded as N/A.
+- Claimed officials and accepted schedule changes are reconciled to their managed spreadsheet cells, including officials who are not rostered players.
+- Result, VOD and statistics posts use recoverable publication queues. VOD and statistics announcements retain their configured notifications.
+- `/resultsedit` updates the existing result without creating a separate the updates channel announcement.
 
-### Changelog 21
+<a name="changelog-16"></a>
 
-**Historical leadership credits** · 19 August 2026
+### YouTube descriptions
 
-Corrected leadership shown in records for completed matches.
+*18 August 2026 · AVL Season IV · #16*
 
-### Changelog 22
+- Generated YouTube titles and descriptions for completed matches using the results, credits, team branding and roster as it stood at match time.
+- Split long descriptions across Discord messages.
 
-**Team emoji editing** · 19 August 2026
+<a name="changelog-17"></a>
 
-Put team emoji changes into team editing.
+### Qualifier spreadsheet previews
 
-### Changelog 23
+*19 August 2026 · AVL Season IV · #17*
 
-**VOD and branding repair** · 21 August 2026
+Qualifier previews will refresh the valid live spreadsheet data for Rounds I–III, even when a corresponding match is already saved in the bot.
 
-Reconciled recording links and older team branding in existing posts.
+<a name="changelog-18"></a>
 
-### Changelog 24
+### Team emoji refresh
 
-**Scheduled roster closures** · 22 August 2026
+*19 August 2026 · AVL Season IV · #18*
 
-Scheduled transaction closures ahead of the qualifying round's matches.
+- `/customupdate` now reconciles Fnatic's stored branding with the current server emoji and refreshes the affected tracked matchup, result, reschedule and Pick'em announcement posts.
+- Existing native poll options and votes are preserved; new polls use the updated emoji.
 
-### Changelog 25
+<a name="changelog-19"></a>
 
-**Guided result builder** · 22 August 2026
+### Captain display reconciliation
 
-Introduced a guided Discord panel for match officials to prepare and record results.
+*19 August 2026 · AVL Season IV · #19*
 
-### Changelog 26
+- Tracked matchup cards refresh when team leadership changes or a relevant member joins or leaves the server, with a periodic reconciliation check.
+- Absent Captains and Vice Captains are omitted from the live display without deleting their stored assignment history.
 
-**Missing match-link recovery** · 23 August 2026
+<a name="changelog-20"></a>
 
-Allowed the result builder to recover when a previous link message was unavailable.
+### Member lookup reliability
 
-### Changelog 27
+*19 August 2026 · AVL Season IV · #20*
 
-**Playoff spreadsheet integration** · 27 August 2026
+Captain reconciliation and spreadsheet membership checks now share a short-lived member cache and a single queued fetch, updated when members join or leave.
 
-Connected playoff scores, standings and round progression to the spreadsheet.
+<a name="changelog-21"></a>
 
-### Changelog 28
+### Historical leadership credits
 
-**Result builder rehearsal** · 28 August 2026
+*19 August 2026 · AVL Season IV · #21*
 
-Added a simulation for rehearsing the officials workflow.
+Kept the recorded captain and vice captain on completed matchup cards, even after a player left the server. Upcoming cards still followed current membership.
 
-### Changelog 29
+<a name="changelog-22"></a>
 
-**Game setup commands** · 29 August 2026
+### Team emoji editing
 
-Generated match-specific commands for referees to copy into the game.
+*19 August 2026 · AVL Season IV · #22*
 
-### Changelog 30
+- Team emoji editing has moved into `/avlteamedit`, accepting a server emoji mention, name or ID. The separate team-emoji command has been removed.
+- Editable tracked team posts refresh after the change, while existing native polls and their votes remain intact.
 
-**Referee setup sequence** · 29 August 2026
+<a name="changelog-23"></a>
 
-Put setup instructions into an order officials could follow during prep.
+### VOD and branding repair
 
-### Changelog 31
+*21 August 2026 · AVL Season IV · #23*
 
-**Concurrent match panels** · 29 August 2026
+- Short youtu.be links are normalised to the standard YouTube watch-link format, with empty video links rejected.
+- Fnatic emoji repair now covers additional tracked posts and bot-owned league-channel history, replacing deleted mentions and literal emoji placeholders.
+- Interrupted history scans can retry. User-authored messages and existing native poll votes are left alone.
 
-Allowed officials to run two result builders at the same time.
+<a name="changelog-24"></a>
 
-### Changelog 32
+### Scheduled roster closures
 
-**Match link preparation** · 29 August 2026
+*22 August 2026 · AVL Season IV · #24*
 
-Prompted the assigned referee to prepare the link ahead of a match.
+- Transactions for both teams are scheduled to close one hour before their current Qualifier match time, with a fenced confirmation in the transactions channel.
+- The resulting roster restrictions are saved and reconciled to the relevant managed roles where possible, rather than being cleared by an ordinary sheet refresh.
+- Rescheduling moves a pending deadline, and saved closure work can recover after a restart.
 
-### Changelog 33
+<a name="changelog-25"></a>
 
-**Match readiness checks** · 29 August 2026
+### Guided result builder
 
-Added checks between pre-match setup and the start of scoring.
+*22 August 2026 · AVL Season IV · #25*
 
-### Changelog 34
+- A configured match can now start a guided result-builder workflow one hour before its scheduled time.
+- The panel covers officials, setup and link collection, followed by match commencement, set scores, MVPs, the quote and result submission.
+- `/setlink`, `/resultofficials` and `/resultmvps` provide the associated match inputs.
+- Temporary panel access is cleaned up after the match workflow is completed.
 
-**Playoff Round II release** · 03 September 2026
+<a name="changelog-26"></a>
 
-Coordinated round advancement with matchup publication.
+### Missing match-link recovery
 
-### Changelog 35
+*23 August 2026 · AVL Season IV · #26*
 
-**Round II announcement headers** · 03 September 2026
+The targeted live result-builder repair will tolerate a deleted historical match-link message and clear its stale tracking record, rather than stopping on Discord's missing-message response.
 
-Restored round header artwork when publishing matchups.
+<a name="changelog-27"></a>
 
-### Changelog 36
+### Playoff spreadsheet integration
 
-**Limited playoff transactions** · 03 September 2026
+*27 August 2026 · AVL Season IV · #27*
 
-Added a team-scoped exception to the closed transaction window.
+- The bot can import the six-team Playoff bracket from the spreadsheet, checking team identities and seeded positions before publication.
+- Results resolve the next bracket positions, including the Grand Final and a bracket reset when required.
+- Set scores, officials, schedule changes, credits and supported media links are projected into their managed Playoffs cells.
+- Previewing the imported bracket does not itself commence or publish the round.
 
-### Changelog 37
+<a name="changelog-28"></a>
 
-**Playoff transaction sources** · 03 September 2026
+### Result builder rehearsal
 
-Distinguished teams that could receive players from teams that could only release them.
+*28 August 2026 · AVL Season IV · #28*
 
-### Changelog 38
+- A separate result-builder simulation can walk through officials, setup, links, scores, MVPs, the quote and the final result preview.
+- The designated controller can use Timeskip and Go Back to inspect the workflow.
+- The simulation keeps its state separate and does not submit a real result, change league assignments or publish a match result.
 
-**Local graphics production** · 08 September 2026
+<a name="changelog-29"></a>
 
-Added production tooling for match graphics.
+### Game setup commands
 
-### Changelog 39
+*29 August 2026 · AVL Season IV · #29*
 
-**Repeatable match-card layout** · 09 September 2026
+- The official panel can generate a match-specific AutoHotkey v2 macro for Windows, using the current teams, roster usernames and BrickColors.
+- The macro includes the team setup sequence, a contrasting referee colour and player-teaming controls.
 
-Introduced a reusable classic match-card composition.
+<a name="changelog-30"></a>
 
-### Changelog 40
+### Referee setup sequence
 
-**Round release and transaction closure** · 09 September 2026
+*29 August 2026 · AVL Season IV · #30*
 
-Restored round headers and updated the Season IV transaction closure.
+- The panel now guides officials through the macro, map cleanup, substitution boxes and Recorder checks as separate confirmed steps, with Go Back controls.
+- Score prompts show the left and right teams, with the relevant Captain and Vice Captain information available in the workflow.
 
-### Changelog 41
+<a name="changelog-31"></a>
 
-**Queued roster operations** · 09 September 2026
+### Concurrent match panels
 
-Coordinated overlapping roster commands so changes could finish in order.
+*29 August 2026 · AVL Season IV · #31*
 
-### Changelog 42
+- The result builder now supports two separate match-specific officials and link channel pairs.
+- Each pair uses the assigned match's officials, setup and result preview, keeping the two workflows separate.
+- Temporary match permissions are removed after the completed workflow's cleanup delay.
 
-**Feature graphics pipeline** · 10 September 2026
+<a name="changelog-32"></a>
 
-Added a workflow for feature posters and player graphics.
+### Match link preparation
 
-### Changelog 43
+*29 August 2026 · AVL Season IV · #32*
 
-**Automatic match panel allocation** · 10 September 2026
+- Added a pre-match step for the assigned Main Referee to supply the private-server link.
+- Carried the saved link into match setup and included a manual alternative to the platform-specific setup macro.
 
-Allocated result-builder panels across scheduled league matches.
+<a name="changelog-33"></a>
 
-### Changelog 44
+### Match readiness checks
 
-**Result-builder preview editor** · 11 September 2026
+*29 August 2026 · AVL Season IV · #33*
 
-Made match-panel previews editable before publication.
+- Expanded readiness checks for substitution boxes, the map, recorder settings and match rules.
+- Updated the existing match-link post when officials supplied a replacement link.
+- Made the four MVP fields optional and displayed N/A for omitted positions.
 
-### Changelog 45
+<a name="changelog-34"></a>
 
-**Shared panel templates** · 12 September 2026
+### Playoff Round II release
 
-Added editing for templates used across officials panels.
+*03 September 2026 · AVL Season IV · #34*
 
-### Changelog 46
+- Playoff matchup cards are released as a complete block rather than waiting on the general announcement spacing.
+- Completing the final match of a round no longer automatically releases the next round. Council receives a recurring reminder until it is commenced manually.
+- Resolved teams and bracket positions are projected into the Playoffs spreadsheet, with corrections to the affected schedule reads and Round II release.
 
-**Mid-match official changes** · 12 September 2026
+<a name="changelog-35"></a>
 
-Preserved progress when match officials were reassigned.
+### Round II announcement headers
 
-### Changelog 47
+*03 September 2026 · AVL Season IV · #35*
 
-**Grand Final rescheduling** · 13 September 2026
+- Round commencement now posts the full header and matchup block together in the matchup channel, without placing an eight-minute gap between those cards.
+- Visual headers are kept out of the other operational channels in this version, while Pick'ems begin eight minutes after commencement and remain spaced apart.
+- A targeted Round II repair can rebuild the affected matchup block and its pending Pick'em schedule.
 
-Updated the final's scheduling window and associated copy.
+<a name="changelog-36"></a>
 
-### Changelog 48
+### Limited playoff transactions
 
-**Championship ring roles** · 27 September 2026
+*03 September 2026 · AVL Season IV · #36*
 
-Added bot registration for championship roles.
+- A scoped Season IV Playoff window allows Offence and Togenashi Togeari to sign unregistered players or transact with each other, while other rosters remain protected.
+- The window does not become public until its opening announcement has been accepted by Discord.
+- Each permitted team's window closes at its Playoff match time. Qualifier closures retain their one-hour deadline.
 
-### Changelog 49
+<a name="changelog-37"></a>
 
-**Reminder worker fix** · 27 September 2026
+### Playoff transaction sources
 
-Restored a missing dependency used by scheduled reminders.
+*03 September 2026 · AVL Season IV · #37*
 
-### Changelog 50
+- The Offence / Togenashi Togeari transaction exception now allows players to be acquired from Astralis and TOG as source-only teams.
+- Source-only teams cannot initiate transactions or receive players through this exception. Other protected rosters remain excluded.
+- The permitted destination teams lose access to the exception when their own match-time closure runs.
 
-**Season IV role archive** · 27 September 2026
+<a name="changelog-38"></a>
 
-Began separating archived team roles from active season operations.
+### Local graphics production
 
-### Changelog 51
+*08 September 2026 · AVL Season IV · #38*
 
-**Pickups team commands** · 01 October 2026
+The local graphics runner is now available through `npm run gfx:run`, alongside the separate GFX production tooling.
 
-Provided copyable setup and team commands for pickup matches.
+<a name="changelog-39"></a>
 
-### Changelog 52
+### Repeatable match-card layout
 
-**Pickups vote setup** · 03 October 2026
+*09 September 2026 · AVL Season IV · #39*
 
-Sent setup instructions at the captain voting stage.
+- A classic match-card compositor can build the supplied layout from existing PNG player subjects and team logos.
+- The template uses explicit fonts and positioning, with comparison output and support for 4K scaling.
+- This 2D composition path runs locally without needing a live database, Discord connection, Blender render or directing model.
 
-### Changelog 53
+<a name="changelog-40"></a>
 
-**Pickups command order** · 03 October 2026
+### Round release and transaction closure
 
-Reordered the setup commands for the normal game workflow.
+*09 September 2026 · AVL Season IV · #40*
 
-### Changelog 54
+- Round commencement again distributes the visual round header to the configured operational channels, alongside the full matchup block.
+- Commencing Season IV Playoff Round III records the final TRANSACTIONS PERMANENTLY CLOSED notice and prevents the ordinary transaction window from being reopened.
+- Later transaction maintenance and round-header notices are routed to the staff transactions channel, while the documented Council maintenance exceptions remain available.
 
-**Championship role restoration** · 04 October 2026
+<a name="changelog-41"></a>
 
-Restored past championship role presentation from final rosters.
+### Queued roster operations
 
-### Changelog 55
+*09 September 2026 · AVL Season IV · #41*
 
-**Season IV ring retention** · 04 October 2026
+- Claims, reschedules, force transactions and ordinary roster interactions now wait in a shared queue instead of immediately asking the user to try again.
+- Waiting interactions are acknowledged, while transaction-closure work keeps priority over queued roster changes.
+- The branch also adds a targeted repair path for the affected Season IV Round III Pick'em post.
 
-Preserved championship roles while archiving historical roster records.
+<a name="changelog-42"></a>
 
-### Changelog 56
+### Feature graphics pipeline
 
-**Live member count** · 06 October 2026
+*10 September 2026 · AVL Season IV · #42*
 
-Added a server member-count channel that updates when membership changes.
+- A separate special GFX workflow supports team matchups, Playoff features, Player of the Week and individual player graphics from a structured brief.
+- Reusable composition and finishing presets provide preview and final exports, with cached base images reused when only the finishing changes.
+- The workflow produces a structured evaluation of measurable layout and copy issues, with bounded automatic adjustments where supported.
+- Editorial copy is not rewritten automatically, and the existing classic match-card renderer remains separate.
+
+<a name="changelog-43"></a>
+
+### Automatic match panel allocation
+
+*10 September 2026 · AVL Season IV · #43*
+
+- Expanded the officials workflow to three reusable slots and allocated an available slot to a claimed match.
+- Requested the Main Referee’s server link on match day and began full setup 30 minutes before the match.
+- Removed temporary access at the end of the workflow.
+
+<a name="changelog-44"></a>
+
+### Result-builder preview editor
+
+*11 September 2026 · AVL Season IV · #44*
+
+- The preview now includes an Edit control for the author, body text, first two fields, thumbnail, image and footer.
+- Confirmed changes are stored as result-builder templates and retained after restarts.
+- Timeskip is limited to timed waits, and the completed preview can be restarted for another review.
+
+<a name="changelog-45"></a>
+
+### Shared panel templates
+
+*12 September 2026 · AVL Season IV · #45*
+
+- Expanded the editor to cover titles, links, colours, timestamps, author details, media, footers and reorderable fields.
+- Saved reusable templates that could fill in the teams and match times automatically.
+
+<a name="changelog-46"></a>
+
+### Mid-match official changes
+
+*12 September 2026 · AVL Season IV · #46*
+
+- Updating officials no longer resets an ongoing result-builder step or invalidates the current prompt solely because an informational update was posted.
+- A pending result preview refreshes its official credits while preserving the recorded scores and quote.
+- Interrupted pending previews can be restored, and the authoritative result is saved before publication or bracket updates begin.
+
+<a name="changelog-47"></a>
+
+### Grand Final rescheduling
+
+*13 September 2026 · AVL Season IV · #47*
+
+- The Season IV Grand Final has its specific extended rescheduling window, without applying the same exception to a possible bracket reset.
+- New standard round windows use the revised Thursday cutoff, while previously stored deadlines retain their existing values.
+- Match footers use the relevant schedule window, and generated YouTube description text uses the intended contact wording.
+
+<a name="changelog-48"></a>
+
+### Championship ring roles
+
+*27 September 2026 · AVL Season IV · #48*
+
+- Added `/ringrole` for Council to register a championship role, label its season and include it in ring check.
+- Protected the previous championship record if the same role was registered for another season.
+
+<a name="changelog-49"></a>
+
+### Reminder worker fix
+
+*27 September 2026 · AVL Season IV · #49*
+
+The reminder worker's missing sent-reminder check has been restored to its imports.
+
+<a name="changelog-50"></a>
+
+### Season IV role archive
+
+*27 September 2026 · AVL Season IV · #50*
+
+- Active Captain, Vice Captain and team roles are cleared for the archived Season IV teams, while Fnatic is retained under this partial-archive step.
+- Roster names and historical records remain stored, and the archived roster text stays white regardless of current server membership.
+- A role sweep can identify leftover archived role assignments, including members outside the bot's current roster records.
+
+<a name="changelog-51"></a>
+
+### Pickups team commands
+
+*01 October 2026 · AVL Season IV · #51*
+
+- Pickup queues can display teaming and setup commands in separate code blocks once NeatQueue's final teams are available.
+- The workflow resolves Roblox usernames through Bloxlink where available and labels supported Discord-name fallbacks as unverified. Unresolved players prevent a complete teaming command from being posted.
+- Tracked command posts are updated when the team post changes, with a recovery scan for queue posts missed during a restart.
+
+<a name="changelog-52"></a>
+
+### Pickups vote setup
+
+*03 October 2026 · AVL Season IV · #52*
+
+- Posted the setup command when captain voting began and the player-teaming command when the draft finished.
+- Tracked the source messages so missed setup posts could recover after a restart.
+
+<a name="changelog-53"></a>
+
+### Pickups command order
+
+*03 October 2026 · AVL Season IV · #53*
+
+- The pickup setup command now runs `f3x me` first, before the team creation, colours, names and gameplay display settings.
+- Existing tracked setup posts can be updated to the corrected command without sending another host ping.
+
+<a name="changelog-54"></a>
+
+### Championship role restoration
+
+*04 October 2026 · AVL Season IV · #54*
+
+Preserved ring eligibility from a champion’s final archived roster across season changes and rejoins.
+
+<a name="changelog-55"></a>
+
+### Season IV ring retention
+
+*04 October 2026 · AVL Season IV · #55*
+
+- Protected archived Season IV roster and playoff formatting from active-season spreadsheet synchronization.
+- Restored championship roles independently of past team and captain roles.
+
+<a name="changelog-56"></a>
+
+### Live member count
+
+*06 October 2026 · AVL Season IV · #56*
+
+- The All Members voice channel will now show the current server member count, including bots.
+- The count is reconciled at startup, after joins and departures, and through a periodic check. Member verification uses a rate-safe REST fetch rather than repeated gateway requests.
 
 ## Season V development
 
-### Changelog 57
+Applications, team entry and roster sheets took shape while the announcements still carried Season IV branding.
 
-**Season V open applications** · 08 October 2026
+<a name="changelog-57"></a>
 
-Introduced open team applications and registration for the new season.
+### Season V open applications
 
-### Changelog 58
+*08 October 2026 · AVL Season IV · #57*
 
-**Season V application integration** · 08 October 2026
+- `/sendapp` can open the Season V Captain application panel, with private numbered tickets for the team name, BrickColor, HEX colour and uploaded logo.
+- Submitted teams receive temporary roles and can build their rosters while their name is reviewed.
+- The TEAM APPS spreadsheet supports 18 application slots and 12-player rosters, including role-derived flags, relative timezones and eligibility colours.
+- The season transition preserves archived Season IV records and refuses to replace a populated season that has not been archived.
+- Season V round artwork and Council controls are added, together with boost tracking from the dates Discord makes available.
 
-Connected temporary registration to the season's team and roster workflows.
+<a name="changelog-58"></a>
 
-### Changelog 59
+### Season V application integration
 
-**Country flags and team role placement** · 08 October 2026
+*08 October 2026 · AVL Season IV · #58*
 
-Updated flag presentation and where Season V team roles are placed.
+- The Season V application system has been integrated into the main bot, including private Captain tickets, temporary team roles and team-name reviews.
+- Team applications and rosters are connected to the 18 application slots in the Season V Spreadsheet, preserving the surrounding sheet layout.
+- The season transition checks that Season IV has been archived before switching the active league context.
+- Season V round artwork, transaction controls and boost tracking are included in the integrated workflow.
 
-### Changelog 60
+<a name="changelog-59"></a>
 
-**Team icons in application sheets** · 08 October 2026
+### Country flags and team role placement
 
-Refreshed archived icons used for Season V applications.
+*08 October 2026 · AVL Season IV · #59*
 
-### Changelog 61
+- Country flags in the application spreadsheet now use the supplied image assets, matched to Discord country roles and stored through the bot's asset archive.
+- New Season V team roles will be placed below the Teams divider.
 
-**Season V entry eligibility** · 08 October 2026
+<a name="changelog-60"></a>
 
-Added qualification checks for eligible teams entering the season.
+### Team icons in application sheets
 
-### Changelog 62
+*08 October 2026 · AVL Season IV · #60*
 
-**Application presentation and branding** · 09 October 2026
+- Team icon cells will refresh their image links from the saved Discord archive when applications are submitted, icons are edited and scheduled reconciliation runs.
+- Empty icon slots are cleared without disturbing the spreadsheet's merged cells.
 
-Updated application messages and team icon and colour presentation.
+<a name="changelog-61"></a>
 
-### Changelog 63
+### Season V entry eligibility
 
-**Officials setup fixes** · 09 October 2026
+*08 October 2026 · AVL Season IV · #61*
 
-Improved the order and recovery of match setup steps.
+- Teams with an approved name and at least 6 players will be marked eligible, then offered Enter Season V rather than being enrolled automatically.
+- Confirmed entries are assigned an available TEAMS slot, with disbanded slots made available again.
+- Names still awaiting review are withheld from the approved-team workflow until a decision has been made.
 
-### Changelog 64
+<a name="changelog-62"></a>
 
-**Format review and command statistics** · 09 October 2026
+### Application presentation and branding
 
-Added staff previews of bot message formats and command usage counters. The preview publisher was later retired.
+*09 October 2026 · AVL Season IV · #62*
 
-### Changelog 65
+- The application panel and welcome steps now use the supplied Season V layout, with separate name, BrickColor, HEX and logo steps.
+- Colour selections display matching swatches, with the uploaded logo included in the final application presentation.
+- Existing current-season Captains and rostered players are prevented from opening conflicting applications.
+- Team branding updates refresh the relevant emoji and role icon, while transaction messages use bold team names.
 
-**Disband and reapplication** · 09 October 2026
+<a name="changelog-63"></a>
 
-Fixed disband handling and allowed eligible captains to reapply.
+### Officials setup fixes
 
-### Changelog 66
+*09 October 2026 · AVL Season IV · #63*
 
-**Team colour contrast** · 10 October 2026
+- Official match setup now provides copyable game commands instead of requiring the AutoHotkey setup path, in both the live panel and its simulation.
+- Referee team colours are selected to avoid white, pale colours and colours too close to the participating teams. Substitution-box guidance includes the relevant previews.
+- Match commencement now points officials back to unfinished setup instead of replacing the active setup step.
+- Late starts, retries and restarts can recover the match workflow without discarding the saved scores or setup position.
 
-Improved text contrast in team spreadsheet headers.
+<a name="changelog-64"></a>
 
-### Changelog 67
+### Format review and command statistics
 
-**Season V webhook presentation** · 10 October 2026
+*09 October 2026 · AVL Season IV · #64*
 
-Updated league announcement branding for Season V.
+- Added staff previews for match, application and other recurring bot messages, with a saved validation decision for each format.
+- Showed native Pick’em questions, choices and durations in a preview without opening an actual vote.
+- Added command usage counters. The format-preview publisher was later retired.
 
-### Changelog 68
+<a name="changelog-65"></a>
 
-**Application submission and season entry** · 10 October 2026
+### Disband and reapplication
 
-Refined registration and the transition from application to league entry.
+*09 October 2026 · AVL Season IV · #65*
 
-### Changelog 69
+- Disbanding now saves the team's changed state before updating its Discord presentation, preventing a failed message update from restoring the old application state.
+- The Apply entry point is refreshed for the affected member, with targeted recovery for applications stuck after a disband.
 
-**Spreadsheet layout recovery** · 11 October 2026
+<a name="changelog-66"></a>
 
-Located moved roster blocks so synchronization could still update them.
+### Team colour contrast
 
-### Changelog 70
+*10 October 2026 · AVL Season IV · #66*
 
-**Application polish** · 11 October 2026
+Team name and BrickColor text will automatically use black or white according to the background colour in TEAM APPS and TEAMS, while preserving the existing font formatting.
 
-Refined application images, team slots and historical transaction displays.
+<a name="changelog-67"></a>
 
-### Changelog 71
+### Season V webhook presentation
 
-**Universities theme** · 11 October 2026
+*10 October 2026 · AVL Season IV · #67*
 
-Set the Season V team-name theme to universities.
+- Managed AVL webhooks will be reconciled to the Season V name and avatar.
+- Outdated message overrides are prevented from replacing the current season branding, with a preview-and-apply maintenance path for existing webhooks.
 
-### Changelog 72
+<a name="changelog-68"></a>
 
-**Application confirmation styling** · 11 October 2026
+### Application submission and season entry
 
-Restored the success colour on recorded applications.
+*10 October 2026 · AVL Season IV · #68*
 
-### Changelog 73
+- Submitted applications now show the intended green confirmation, with ticket deletion scheduled for 5 minutes and recoverable after a restart.
+- Application creation is processed in order to prevent duplicate tickets, with the correct Season V role mentions.
+- Eligible teams notify their current Captain and show Enter Season V. Entry checks eligibility and remaining capacity again when clicked.
+- Outdated entry buttons are removed without repeatedly pinging the Captain.
 
-**Season V launch recovery** · 11 October 2026
+<a name="changelog-69"></a>
 
-Improved launch controls and retries for application spreadsheet updates.
+### Spreadsheet layout recovery
+
+*11 October 2026 · AVL Season IV · #69*
+
+- Team blocks are located by their numbered heading and C / VC labels, allowing application and entered-team slots to move across rows or columns.
+- Roster additions, removals and Vice Captain promotions follow the detected block, with old cells cleared and the six-player eligibility indicator updated.
+- Missing or duplicate required slots stop the update before team values or formatting are written to an unintended area.
+
+<a name="changelog-70"></a>
+
+### Application polish
+
+*11 October 2026 · AVL Season IV · #70*
+
+- Uploaded team logos are preserved as supplied. Small colour swatches are kept to the recorded and final application messages.
+- The application conversation uses the intended initial webhook message followed by bot messages, with its counter reset correctly.
+- Spreadsheet slots are located from their Captain and Vice Captain anchors, allowing moved slots to synchronise and disbanded cells to clear correctly.
+- Transaction history can replace old team mentions with plain bold team names, with retries for interrupted repairs.
+
+<a name="changelog-71"></a>
+
+### Universities theme
+
+*11 October 2026 · AVL Season IV · #71*
+
+The Season V application theme has been changed to Universities.
+
+<a name="changelog-72"></a>
+
+### Application confirmation styling
+
+*11 October 2026 · AVL Season IV · #72*
+
+Recorded name, BrickColor, HEX and icon messages will use green accents again, including a skipped HEX step. Input prompts remain blue.
+
+<a name="changelog-73"></a>
+
+### Season V launch recovery
+
+*11 October 2026 · AVL Season IV · #73*
+
+- Application and roster spreadsheet updates now retry from the latest saved team state after failures, rather than leaving a failed update unresolved.
+- Disbanded applications have their old review controls cancelled, and name decisions require the appropriate active Moderator access.
+- Council has a recoverable Commence Season V control for the launch presentation, application panel and related season setup.
+- The launch control keeps track of completed steps so it can resume without blindly reposting the same announcements.
 
 ## Season V polish and automation
 
-### Changelog 74
+<a name="changelog-74"></a>
 
-**Spreadsheet text fitting** · 11 October 2026
+### Spreadsheet text fitting
 
-Adjusted team names and roster text to fit their cells.
+*11 October 2026 · AVL Season V · #74*
 
-### Changelog 75
+- Team and player names are measured against their spreadsheet cell widths, using the intended fonts, and reduced where necessary to fit.
+- Shorter names and cleared slots return to their normal font sizes. Text overflow is clipped without changing the existing cell widths or merges.
 
-**Team name size thresholds** · 11 October 2026
+<a name="changelog-75"></a>
 
-Adjusted when spreadsheet team headers need smaller text.
+### Team name size thresholds
 
-### Changelog 76
+*11 October 2026 · AVL Season V · #75*
 
-**Long team name padding** · 11 October 2026
+Team-name fitting now allows less spare padding before reducing the font size, keeping names at 12pt where they fit. Player username padding is unchanged.
 
-Improved team header space so long names can retain a readable size.
+<a name="changelog-76"></a>
 
-### Changelog 77
+### Long team name padding
 
-**Startup webhook recovery** · 11 October 2026
+*11 October 2026 · AVL Season V · #76*
 
-Kept webhook branding updates from holding up bot startup.
+Reduced the padding used to measure long team names so more could stay at 12pt. Player username sizing stayed the same.
 
-### Changelog 78
+<a name="changelog-77"></a>
 
-**Season V team role ordering** · 12 October 2026
+### Startup webhook recovery
 
-Ordered team roles by registration sequence.
+*11 October 2026 · AVL Season V · #77*
 
-### Changelog 79
+- Webhooks already using the correct Season V branding will no longer receive unnecessary repeated avatar updates.
+- Branding reconciliation runs without blocking the bot from becoming ready to handle commands.
 
-**Roster username display** · 12 October 2026
+<a name="changelog-78"></a>
 
-Adjusted spreadsheet font sizing for a roster username display case.
+### Season V team role ordering
 
-### Changelog 80
+*12 October 2026 · AVL Season V · #78*
 
-**Spreadsheet image renewal** · 13 October 2026
+- Team roles will be arranged with older teams at the top and newer teams at the bottom, using their role creation order.
+- Renaming or enrolling a team will not move it to a new position solely because that action occurred later.
 
-Refreshed expiring image URLs used by roster sheets.
+<a name="changelog-79"></a>
 
-### Changelog 81
+### Roster username display
 
-**Workspace consolidation** · 15 October 2026
+*12 October 2026 · AVL Season V · #79*
 
-Consolidated development and local graphics tooling. This was a maintenance entry.
+Preserved an approved 8pt roster display exception after automatic spreadsheet synchronization.
 
-### Changelog 82
+<a name="changelog-80"></a>
 
-**Captain list command** · 22 October 2026
+### Spreadsheet image renewal
 
-Added a way to list enrolled teams and their captains in slot order.
+*13 October 2026 · AVL Season V · #80*
 
-### Changelog 83
+Renewed expiring image references used in roster sheets. Failed updates could retry without rewriting roster values or formatting.
 
-**Transaction roster counts** · 22 October 2026
+<a name="changelog-81"></a>
 
-Corrected how roster capacity is displayed in Season V transactions.
+### Workspace consolidation
 
-### Changelog 84
+*15 October 2026 · AVL Season V · #81*
 
-**Unknown and International flags** · 22 October 2026
+- Previously separate AVL bot and local GFX development work has been brought into the repository's main development history.
+- The GFX tools remain optional and separate from the Discord bot runtime, with workspace guidance and checks for the consolidated setup.
 
-Adjusted the fallback flag used when a country is unavailable.
+<a name="changelog-82"></a>
 
-### Changelog 85
+### Captain list command
 
-**Season V workflow reliability** · 22 October 2026
+*22 October 2026 · AVL Season V · #82*
 
-Improved transaction presentation, team reviews, flag handling and roster-sheet synchronization.
+- `/avlcaptains` will post enrolled current-season teams and their Captains in the formatting channel, following the TEAMS spreadsheet order.
+- The list uses team emojis and bold names without pinging Captains. Pending applications and disbanded teams are excluded.
 
-### Changelog 86
+<a name="changelog-83"></a>
 
-**Automatic channel introductions** · 22 October 2026
+### Transaction roster counts
 
-Added branded headers and recoverable introductions for newly created league channels.
+*22 October 2026 · AVL Season V · #83*
 
-### Changelog 87
+Season V transaction messages will show rosters out of 12 players rather than 13, with a targeted repair for the affected existing roster displays.
 
-**October integration snapshot** · 22 October 2026
+<a name="changelog-84"></a>
 
-Recorded the channel-introduction change entering the main line. This is the same feature as entry 86.
+### Unknown and International flags
+
+*22 October 2026 · AVL Season V · #84*
+
+The Unknown / International flag has been replaced with a grey question mark, with the matching archived asset and spreadsheet repair support.
+
+<a name="changelog-85"></a>
+
+### Season V workflow reliability
+
+*22 October 2026 · AVL Season V · #85*
+
+- Moved Google Sheets network writes out of the shared command queue.
+- Gave `/avlsnake` recipients controls to accept, deny or block. Pending requests expired when the transaction window closed.
+- Kept team-name review decisions visible and allowed team blocks to move without losing formatting.
+- Queued sheet refreshes after country-role changes and preserved historical branding when cleaning up old emoji.
+- Distinguished a failed Bloxlink lookup from a successful profile refresh.
+
+<a name="changelog-86"></a>
+
+### Automatic channel introductions
+
+*22 October 2026 · AVL Season V · #86*
+
+- Generated a branded header and purpose description for newly created text and announcement channels.
+- Used the channel topic when available and rendered headers for channels without prepared artwork.
+- Recovered partially completed introductions without sending duplicates. Application tickets retained their own flow.
+
+<a name="changelog-87"></a>
+
+### October integration snapshot
+
+*22 October 2026 · AVL Season V · #87*
+
+Merged the [automatic channel introductions](#changelog-86) into the main branch. This entry records the integration of the same feature.
 
 ## Late October through the public release
 
-- **Late October — League operations.** Player status, country flags, pickups, Season V applications and YouTube descriptions were refined. Channel-introduction review and the Discord assistant were added or improved.
-- **November — Reliability and archive work.** The staff format-preview publisher was retired. Publication recovery and role-colour retention were improved, along with championship-role presentation.
-- **Early December — Community and roster workflows.** Added giveaways and participant views, updated member roles, and refined transaction presentation and Season V eligibility.
-- **11 December — Public release.** Published the bot under MIT with sample data and installation-specific configuration. The public repository starts with the release snapshot.
+### Application, match and staff tools
+
+*Late October 2026 · Season V*
+
+- Added modal applications and routed older buttons to the current entry point. Improved player status, country flag persistence and pickup setup messages.
+- Updated recording descriptions and channel headers. Added channel-introduction review and extended the Discord assistant.
+
+### Maintenance and community features
+
+*November to early December 2026 · Season V*
+
+- Retired the staff format-preview publisher. Improved league post recovery, championship role presentation and role-colour restoration after boost changes.
+- Added giveaways and participant views, updated member role handling, and refined transactions and team eligibility messages.
+
+### AVL Bot goes open source
+
+*11 December 2026 · Public release*
+
+Published the bot under the MIT License with sample data and installation-specific configuration. The public project starts with this release snapshot. Subsequent changes are recorded in the [public changelog](../CHANGELOG.md).
