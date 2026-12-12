@@ -4,7 +4,7 @@ AVL Bot started with Season III match schedules, announcements and reminders. Th
 
 **Browse by period** · [Before All-Stars](#before-the-all-stars-changelogs) · [All-Stars and Season IV](#all-stars-and-season-iv) · [Season V development](#season-v-development) · [Season V polish and automation](#season-v-polish-and-automation) · [Late October through December](#late-october-through-december)
 
-Dates under each title refer to the development record. The deployment line gives the earliest matching Railway production record found. A direct match is tied to the archived commit or pull request merge. A later match contains the same commit or an equivalent patch. The timestamps show when Railway created the deployment records. They do not establish when the bot was ready to use. Times are in Brisbane (AEST). Some features were revised or retired later.
+Dates under each title refer to the development record. The deployment line gives the earliest matching Railway production record found. A direct match is tied to the archived commit or pull request merge. A later match contains the same commit or an equivalent patch. The timestamps show when Railway created the deployment records. They do not establish when the bot was ready to use. Times are in GMT+10. Some features were revised or retired later.
 
 ## Before the All-Stars changelogs
 
@@ -23,12 +23,12 @@ Match scheduling and Discord publication were already present in the first saved
 - Claim or give up match assignments with `/claim` and `/unclaim`.
 - Apply the league’s referee and media role limits when members claim assignments.
 - Track staffing slots separately from the fixture itself, so officials and media can see who is assigned.
-- Post the day-of schedule reminder at **7:00 AM Brisbane time**.
+- Post the day-of schedule reminder at **7:00 AM GMT+10**.
 - Post the one-hour reminder relative to the current scheduled start time.
 - Catch up on due reminders with `/refresh`.
 
 ### Rescheduling and Council overrides
-- Start a captain reschedule request with `/reschedule` using Brisbane date and time.
+- Start a captain reschedule request with `/reschedule` using GMT+10 date and time.
 - Give authorized team leaders **Accept**, **Deny** and **Revoke** controls on the request.
 - Save the request and its outcome with the match.
 - Let Council set a new time with `/forcesched` without waiting for captain approval.
@@ -101,7 +101,7 @@ Source snapshots `ee7df7e`, `8978e8d`, `8c8b642`, `d24c130`, `8e90f63`, `feb0f1e
 
 *11 July 2026 · All-Stars · AVL Season IV · #01*
 
-Branch `agent/all-stars-semi-finals` · **Deployment** Production deployment recorded · 11 July 2026, 6:30 AM AEST
+Branch `agent/all-stars-semi-finals` · **Deployment** Production deployment recorded · 11 July 2026, 6:30 AM GMT+10
 
 - Scheduled a single announcement block for the OCE semi-finals with matchups, prizes and Pick’em artwork.
 - Added single-choice Pick’em polls and two reminders before each match, one at 60 minutes and one at 10 minutes.
@@ -113,7 +113,7 @@ Branch `agent/all-stars-semi-finals` · **Deployment** Production deployment rec
 
 *11 July 2026 · All-Stars · AVL Season IV · #02*
 
-Branch `agent/prevent-unchanged-header-edits` · **Deployment** Production deployment recorded · 11 July 2026, 6:44 AM AEST
+Branch `agent/prevent-unchanged-header-edits` · **Deployment** Production deployment recorded · 11 July 2026, 6:44 AM GMT+10
 
 - Left unchanged headers and artwork in place on refresh.
 - Opened Pick’em polls eight hours before the scheduled match and closed them at match start.
@@ -125,7 +125,7 @@ Branch `agent/prevent-unchanged-header-edits` · **Deployment** Production deplo
 
 *18 July 2026 · All-Stars · AVL Season IV · #03*
 
-Branch `agent/all-stars-finals` · **Deployment** Production deployment recorded · 18 July 2026, 9:53 AM AEST
+Branch `agent/all-stars-finals` · **Deployment** Production deployment recorded · 18 July 2026, 9:53 AM GMT+10
 
 - Added West vs North as a best-of-three and East vs South as a best-of-five, with a finals header and preview.
 - Matchups, results, reminders and Pick'ems now use the revised compact presentation, including VS., simplified official listings and result information at the bottom.
@@ -138,7 +138,7 @@ Branch `agent/all-stars-finals` · **Deployment** Production deployment recorded
 
 *18 July 2026 · All-Stars · AVL Season IV · #04*
 
-Branch `agent/all-stars-finals-release` · **Deployment** Production deployment recorded · 18 July 2026, 10:11 AM AEST
+Branch `agent/all-stars-finals-release` · **Deployment** Production deployment recorded · 18 July 2026, 10:11 AM GMT+10
 
 - Council can now use `/allstarspreview` and `/allstarsfinals` to preview and release the Finals block.
 - Finals polls and reminders will remain inactive until the release is explicitly triggered.
@@ -150,7 +150,7 @@ Branch `agent/all-stars-finals-release` · **Deployment** Production deployment 
 
 *18 July 2026 · All-Stars · AVL Season IV · #05*
 
-Branch `agent/simplify-all-stars-finals-footer` · **Deployment** Production deployment recorded · 18 July 2026, 10:42 AM AEST
+Branch `agent/simplify-all-stars-finals-footer` · **Deployment** Production deployment recorded · 18 July 2026, 10:42 AM GMT+10
 
 The extra All-Stars-specific rescheduling bullet has been removed from the Finals footer. The standard rescheduling information remains.
 
@@ -160,7 +160,7 @@ The extra All-Stars-specific rescheduling bullet has been removed from the Final
 
 *18 July 2026 · AVL Season IV · #06*
 
-Branch `agent/verify-vod-webhook` · **Deployment** Production deployment recorded · 18 July 2026, 11:11 AM AEST
+Branch `agent/verify-vod-webhook` · **Deployment** Production deployment recorded · 18 July 2026, 11:11 AM GMT+10
 
 Added checks to the recording publication workflow for match selection, recorder credits, video URLs and the configured delivery destination.
 
@@ -170,7 +170,7 @@ Added checks to the recording publication workflow for match selection, recorder
 
 *19 July 2026 · AVL Season IV · #07*
 
-Branch `agent/allow-any-result-mentions` · **Deployment** Production deployment recorded · 19 July 2026, 4:14 PM AEST
+Branch `agent/allow-any-result-mentions` · **Deployment** Production deployment recorded · 19 July 2026, 4:14 PM GMT+10
 
 - `/results` and `/resultsedit` now accept user mentions or Discord user references for result credits, including users who are no longer in the server or are not linked to a league profile.
 - Team, Referee and Media roles are no longer required for the person being credited. Permissions for the person submitting the result still apply.
@@ -181,7 +181,7 @@ Branch `agent/allow-any-result-mentions` · **Deployment** Production deployment
 
 *23 July 2026 · AVL Season IV · #08*
 
-Branch `agent/cleanup-transactions-and-snake-captains` · **Deployment** Production deployment recorded · 23 July 2026, 1:06 PM AEST
+Branch `agent/cleanup-transactions-and-snake-captains` · **Deployment** Production deployment recorded · 23 July 2026, 1:06 PM GMT+10
 
 - Targeted historical transaction records and their pending states have been cleaned up, with missing old messages handled without stopping the repair.
 - Captains cannot be recruited by another team through ordinary transaction requests. The restriction is checked again when a pending request is accepted.
@@ -192,7 +192,7 @@ Branch `agent/cleanup-transactions-and-snake-captains` · **Deployment** Product
 
 *24 July 2026 · AVL Season IV · #09*
 
-Branch `agent/customupdate-team-role-colours` · **Deployment** Production deployment recorded · 24 July 2026, 5:59 AM AEST
+Branch `agent/customupdate-team-role-colours` · **Deployment** Production deployment recorded · 24 July 2026, 5:59 AM GMT+10
 
 - `/customupdate` now reads team colours from the visible TEAMS spreadsheet backgrounds and applies them to editable team roles.
 - The separate `/refresh` and `/sheetsync` commands have been removed from this workflow. Placeholder and uneditable roles are skipped.
@@ -203,7 +203,7 @@ Branch `agent/customupdate-team-role-colours` · **Deployment** Production deplo
 
 *24 July 2026 · All-Stars · AVL Season IV · #10*
 
-Branch `agent/remove-all-stars-add-tally-pickems` · **Deployment** Production deployment recorded · 24 July 2026, 6:33 PM AEST
+Branch `agent/remove-all-stars-add-tally-pickems` · **Deployment** Production deployment recorded · 24 July 2026, 6:33 PM GMT+10
 
 - All-Stars-specific commands, controls and scheduled work have been retired from the active bot workflow.
 - `/tallypickems` has been added to count correct saved votes for current-season league matches and display the leaderboard from most to least correct picks.
@@ -214,7 +214,7 @@ Branch `agent/remove-all-stars-add-tally-pickems` · **Deployment** Production d
 
 *24 July 2026 · AVL Season IV · #11*
 
-Branch `agent/move-pickem-tally-to-customupdate` · **Deployment** Production deployment recorded · 24 July 2026, 8:16 PM AEST
+Branch `agent/move-pickem-tally-to-customupdate` · **Deployment** Production deployment recorded · 24 July 2026, 8:16 PM GMT+10
 
 The Pick'em leaderboard has been moved into `/customupdate`, using saved votes and recorded match winners. The standalone `/tallypickems` command has been removed.
 
@@ -224,7 +224,7 @@ The Pick'em leaderboard has been moved into `/customupdate`, using saved votes a
 
 *24 July 2026 · AVL Season IV · #12*
 
-Branch `agent/transactions-status` · **Deployment** Production deployment recorded · 24 July 2026, 8:50 PM AEST
+Branch `agent/transactions-status` · **Deployment** Production deployment recorded · 24 July 2026, 8:50 PM GMT+10
 
 - Council can now set `/transactions status:Open|Closed`, with the selected state kept across bot restarts.
 - Closed transactions block ordinary roster changes and pending acceptances. Requests can still be denied, revoked or cancelled.
@@ -235,7 +235,7 @@ Branch `agent/transactions-status` · **Deployment** Production deployment recor
 
 *04 August 2026 · AVL Season IV · #13*
 
-Branch `agent/add-slot-9-self-remove-consent` · **Deployment** Production deployment recorded · 4 August 2026, 12:40 PM AEST
+Branch `agent/add-slot-9-self-remove-consent` · **Deployment** Production deployment recorded · 4 August 2026, 12:40 PM GMT+10
 
 - A ninth Season IV team slot has been added to the role and spreadsheet configuration.
 - Players who confirm their own removal from a team will require a targeted Accept / Deny invitation before being added again.
@@ -247,7 +247,7 @@ Branch `agent/add-slot-9-self-remove-consent` · **Deployment** Production deplo
 
 *04 August 2026 · AVL Season IV · #14*
 
-Branch `agent/remove-slot-9` · **Deployment** Production deployment recorded · 4 August 2026, 1:50 PM AEST
+Branch `agent/remove-slot-9` · **Deployment** Production deployment recorded · 4 August 2026, 1:50 PM GMT+10
 
 The ninth team slot has been removed, restoring the Season IV configuration to 8 teams. The self-removal consent system remains in place.
 
@@ -257,7 +257,7 @@ The ninth team slot has been removed, restoring the Season IV configuration to 8
 
 *16 August 2026 · AVL Season IV · #15*
 
-Branch `fix/resultsedit-next-round` · **Deployment** Production deployment recorded · 16 August 2026, 12:31 PM AEST
+Branch `fix/resultsedit-next-round` · **Deployment** Production deployment recorded · 16 August 2026, 12:31 PM GMT+10
 
 - Qualifier results now synchronise set scores and their colours to the spreadsheet, with missing final official positions recorded as N/A.
 - Claimed officials and accepted schedule changes are reconciled to their managed spreadsheet cells, including officials who are not rostered players.
@@ -270,7 +270,7 @@ Branch `fix/resultsedit-next-round` · **Deployment** Production deployment reco
 
 *18 August 2026 · AVL Season IV · #16*
 
-Branch `codex/youtube-description-generator` · **Deployment** Production deployment recorded · 18 August 2026, 9:30 PM AEST
+Branch `codex/youtube-description-generator` · **Deployment** Production deployment recorded · 18 August 2026, 9:30 PM GMT+10
 
 - Generated YouTube titles and descriptions for completed matches using the results, credits, team branding and roster as it stood at match time.
 - Split long descriptions across Discord messages.
@@ -281,7 +281,7 @@ Branch `codex/youtube-description-generator` · **Deployment** Production deploy
 
 *19 August 2026 · AVL Season IV · #17*
 
-Branch `codex/qualifier-round-3-sheet-import` · **Deployment** Production deployment recorded · 19 August 2026, 6:04 PM AEST
+Branch `codex/qualifier-round-3-sheet-import` · **Deployment** Production deployment recorded · 19 August 2026, 6:04 PM GMT+10
 
 Qualifier previews will refresh the valid live spreadsheet data for Rounds I–III, even when a corresponding match is already saved in the bot.
 
@@ -291,7 +291,7 @@ Qualifier previews will refresh the valid live spreadsheet data for Rounds I–I
 
 *19 August 2026 · AVL Season IV · #18*
 
-Branch `codex/customupdate-fnatic-emoji` · **Deployment** Production deployment recorded · 19 August 2026, 6:22 PM AEST
+Branch `codex/customupdate-fnatic-emoji` · **Deployment** Production deployment recorded · 19 August 2026, 6:22 PM GMT+10
 
 - `/customupdate` now reconciles Fnatic's stored branding with the current server emoji and refreshes the affected tracked matchup, result, reschedule and Pick'em announcement posts.
 - Existing native poll options and votes are preserved; new polls use the updated emoji.
@@ -302,7 +302,7 @@ Branch `codex/customupdate-fnatic-emoji` · **Deployment** Production deployment
 
 *19 August 2026 · AVL Season IV · #19*
 
-Branch `codex/live-captain-reconciliation` · **Deployment** Production deployment recorded · 19 August 2026, 6:30 PM AEST
+Branch `codex/live-captain-reconciliation` · **Deployment** Production deployment recorded · 19 August 2026, 6:30 PM GMT+10
 
 - Tracked matchup cards refresh when team leadership changes or a relevant member joins or leaves the server, with a periodic reconciliation check.
 - Absent Captains and Vice Captains are omitted from the live display without deleting their stored assignment history.
@@ -313,7 +313,7 @@ Branch `codex/live-captain-reconciliation` · **Deployment** Production deployme
 
 *19 August 2026 · AVL Season IV · #20*
 
-Branch `codex/captain-reconcile-member-cache` · **Deployment** Production deployment recorded · 19 August 2026, 6:33 PM AEST
+Branch `codex/captain-reconcile-member-cache` · **Deployment** Production deployment recorded · 19 August 2026, 6:33 PM GMT+10
 
 Captain reconciliation and spreadsheet membership checks now share a short-lived member cache and a single queued fetch, updated when members join or leave.
 
@@ -323,7 +323,7 @@ Captain reconciliation and spreadsheet membership checks now share a short-lived
 
 *19 August 2026 · AVL Season IV · #21*
 
-Branch `codex/restore-historical-drx-vice` · **Deployment** Production deployment recorded · 19 August 2026, 8:56 PM AEST
+Branch `codex/restore-historical-drx-vice` · **Deployment** Production deployment recorded · 19 August 2026, 8:56 PM GMT+10
 
 Kept the recorded captain and vice captain on completed matchup cards, even after a player left the server. Upcoming cards still followed current membership.
 
@@ -333,7 +333,7 @@ Kept the recorded captain and vice captain on completed matchup cards, even afte
 
 *19 August 2026 · AVL Season IV · #22*
 
-Branch `codex/merge-teamemoji-into-teamedit` · **Deployment** Production deployment recorded · 19 August 2026, 8:59 PM AEST
+Branch `codex/merge-teamemoji-into-teamedit` · **Deployment** Production deployment recorded · 19 August 2026, 8:59 PM GMT+10
 
 - Team emoji editing has moved into `/avlteamedit`, accepting a server emoji mention, name or ID. The separate team-emoji command has been removed.
 - Editable tracked team posts refresh after the change, while existing native polls and their votes remain intact.
@@ -344,7 +344,7 @@ Branch `codex/merge-teamemoji-into-teamedit` · **Deployment** Production deploy
 
 *21 August 2026 · AVL Season IV · #23*
 
-Branch `codex/vod-fnatic-live-repair` · **Deployment** Production deployment recorded · 21 August 2026, 9:27 PM AEST
+Branch `codex/vod-fnatic-live-repair` · **Deployment** Production deployment recorded · 21 August 2026, 9:27 PM GMT+10
 
 - Short youtu.be links are normalised to the standard YouTube watch-link format, with empty video links rejected.
 - Fnatic emoji repair now covers additional tracked posts and bot-owned league-channel history, replacing deleted mentions and literal emoji placeholders.
@@ -356,7 +356,7 @@ Branch `codex/vod-fnatic-live-repair` · **Deployment** Production deployment re
 
 *22 August 2026 · AVL Season IV · #24*
 
-Branch `agent/round-three-transaction-locks` · **Deployment** Included in a later production deployment record · 22 August 2026, 3:30 PM AEST
+Branch `agent/round-three-transaction-locks` · **Deployment** Included in a later production deployment record · 22 August 2026, 3:30 PM GMT+10
 
 - Transactions for both teams are scheduled to close one hour before their current Qualifier match time, with a fenced confirmation in the transactions channel.
 - The resulting roster restrictions are saved and reconciled to the relevant managed roles where possible, rather than being cleared by an ordinary sheet refresh.
@@ -368,7 +368,7 @@ Branch `agent/round-three-transaction-locks` · **Deployment** Included in a lat
 
 *22 August 2026 · AVL Season IV · #25*
 
-Branch `agent/result-builder-alpha` · **Deployment** Included in a later production deployment record · 22 August 2026, 5:34 PM AEST
+Branch `agent/result-builder-alpha` · **Deployment** Included in a later production deployment record · 22 August 2026, 5:34 PM GMT+10
 
 - A configured match can now start a guided result-builder workflow one hour before its scheduled time.
 - The panel covers officials, setup and link collection, followed by match commencement, set scores, MVPs, the quote and result submission.
@@ -381,7 +381,7 @@ Branch `agent/result-builder-alpha` · **Deployment** Included in a later produc
 
 *23 August 2026 · AVL Season IV · #26*
 
-Branch `agent/result-builder-live-state` · **Deployment** Included in a later production deployment record · 23 August 2026, 11:06 PM AEST
+Branch `agent/result-builder-live-state` · **Deployment** Included in a later production deployment record · 23 August 2026, 11:06 PM GMT+10
 
 The targeted live result-builder repair will tolerate a deleted historical match-link message and clear its stale tracking record, rather than stopping on Discord's missing-message response.
 
@@ -391,7 +391,7 @@ The targeted live result-builder repair will tolerate a deleted historical match
 
 *27 August 2026 · AVL Season IV · #27*
 
-Branch `codex/playoff-sheet-integration` · **Deployment** Production deployment recorded · 28 August 2026, 1:17 AM AEST
+Branch `codex/playoff-sheet-integration` · **Deployment** Production deployment recorded · 28 August 2026, 1:17 AM GMT+10
 
 - The bot can import the six-team Playoff bracket from the spreadsheet, checking team identities and seeded positions before publication.
 - Results resolve the next bracket positions, including the Grand Final and a bracket reset when required.
@@ -404,7 +404,7 @@ Branch `codex/playoff-sheet-integration` · **Deployment** Production deployment
 
 *28 August 2026 · AVL Season IV · #28*
 
-Branch `agent/result-builder-simulation` · **Deployment** Included in a later production deployment record · 28 August 2026, 2:32 PM AEST
+Branch `agent/result-builder-simulation` · **Deployment** Included in a later production deployment record · 28 August 2026, 2:32 PM GMT+10
 
 - A separate result-builder simulation can walk through officials, setup, links, scores, MVPs, the quote and the final result preview.
 - The designated controller can use Timeskip and Go Back to inspect the workflow.
@@ -416,7 +416,7 @@ Branch `agent/result-builder-simulation` · **Deployment** Included in a later p
 
 *29 August 2026 · AVL Season IV · #29*
 
-Branch `agent/match-setup-macro` · **Deployment** Included in a later production deployment record · 29 August 2026, 6:04 AM AEST
+Branch `agent/match-setup-macro` · **Deployment** Included in a later production deployment record · 29 August 2026, 6:04 AM GMT+10
 
 - The official panel can generate a match-specific AutoHotkey v2 macro for Windows, using the current teams, roster usernames and BrickColors.
 - The macro includes the team setup sequence, a contrasting referee colour and player-teaming controls.
@@ -427,7 +427,7 @@ Branch `agent/match-setup-macro` · **Deployment** Included in a later productio
 
 *29 August 2026 · AVL Season IV · #30*
 
-Branch `agent/result-builder-setup-guide` · **Deployment** Included in a later production deployment record · 29 August 2026, 6:19 AM AEST
+Branch `agent/result-builder-setup-guide` · **Deployment** Included in a later production deployment record · 29 August 2026, 6:19 AM GMT+10
 
 - The panel now guides officials through the macro, map cleanup, substitution boxes and Recorder checks as separate confirmed steps, with Go Back controls.
 - Score prompts show the left and right teams, with the relevant Captain and Vice Captain information available in the workflow.
@@ -438,7 +438,7 @@ Branch `agent/result-builder-setup-guide` · **Deployment** Included in a later 
 
 *29 August 2026 · AVL Season IV · #31*
 
-Branch `agent/dual-result-builders` · **Deployment** Production deployment recorded · 29 August 2026, 6:54 AM AEST
+Branch `agent/dual-result-builders` · **Deployment** Production deployment recorded · 29 August 2026, 6:54 AM GMT+10
 
 - The result builder now supports two separate match-specific officials and link channel pairs.
 - Each pair uses the assigned match's officials, setup and result preview, keeping the two workflows separate.
@@ -450,7 +450,7 @@ Branch `agent/dual-result-builders` · **Deployment** Production deployment reco
 
 *29 August 2026 · AVL Season IV · #32*
 
-Branch `agent/referee-link-preflight` · **Deployment** Production deployment recorded · 29 August 2026, 1:32 PM AEST
+Branch `agent/referee-link-preflight` · **Deployment** Production deployment recorded · 29 August 2026, 1:32 PM GMT+10
 
 - Added a pre-match step for the assigned Main Referee to supply the private-server link.
 - Carried the saved link into match setup and included a manual alternative to the platform-specific setup macro.
@@ -461,7 +461,7 @@ Branch `agent/referee-link-preflight` · **Deployment** Production deployment re
 
 *29 August 2026 · AVL Season IV · #33*
 
-Branch `agent/result-builder-match-readiness` · **Deployment** Included in a later production deployment record · 29 August 2026, 2:33 PM AEST
+Branch `agent/result-builder-match-readiness` · **Deployment** Included in a later production deployment record · 29 August 2026, 2:33 PM GMT+10
 
 - Expanded readiness checks for substitution boxes, the map, recorder settings and match rules.
 - Updated the existing match-link post when officials supplied a replacement link.
@@ -473,7 +473,7 @@ Branch `agent/result-builder-match-readiness` · **Deployment** Included in a la
 
 *03 September 2026 · AVL Season IV · #34*
 
-Branch `agent/r2-playoff-matchup-release` · **Deployment** Included in a later production deployment record · 3 September 2026, 6:34 PM AEST
+Branch `agent/r2-playoff-matchup-release` · **Deployment** Included in a later production deployment record · 3 September 2026, 6:34 PM GMT+10
 
 - Playoff matchup cards are released as a complete block rather than waiting on the general announcement spacing.
 - Completing the final match of a round no longer automatically releases the next round. Council receives a recurring reminder until it is commenced manually.
@@ -485,7 +485,7 @@ Branch `agent/r2-playoff-matchup-release` · **Deployment** Included in a later 
 
 *03 September 2026 · AVL Season IV · #35*
 
-Branch `agent/r2-header-repost` · **Deployment** Included in a later production deployment record · 3 September 2026, 6:44 PM AEST
+Branch `agent/r2-header-repost` · **Deployment** Included in a later production deployment record · 3 September 2026, 6:44 PM GMT+10
 
 - Round commencement now posts the full header and matchup block together in the matchup channel, without placing an eight-minute gap between those cards.
 - Visual headers are kept out of the other operational channels in this version, while Pick'ems begin eight minutes after commencement and remain spaced apart.
@@ -497,7 +497,7 @@ Branch `agent/r2-header-repost` · **Deployment** Included in a later production
 
 *03 September 2026 · AVL Season IV · #36*
 
-Branch `codex/scoped-offence-togenashi-transactions` · **Deployment** Included in a later production deployment record · 3 September 2026, 9:08 PM AEST
+Branch `codex/scoped-offence-togenashi-transactions` · **Deployment** Included in a later production deployment record · 3 September 2026, 9:08 PM GMT+10
 
 - A scoped Season IV Playoff window allows Offence and Togenashi Togeari to sign unregistered players or transact with each other, while other rosters remain protected.
 - The window does not become public until its opening announcement has been accepted by Discord.
@@ -509,7 +509,7 @@ Branch `codex/scoped-offence-togenashi-transactions` · **Deployment** Included 
 
 *03 September 2026 · AVL Season IV · #37*
 
-Branch `codex/expand-scoped-transaction-sources` · **Deployment** Included in a later production deployment record · 3 September 2026, 9:31 PM AEST
+Branch `codex/expand-scoped-transaction-sources` · **Deployment** Included in a later production deployment record · 3 September 2026, 9:31 PM GMT+10
 
 - The Offence / Togenashi Togeari transaction exception now allows players to be acquired from Astralis and TOG as source-only teams.
 - Source-only teams cannot initiate transactions or receive players through this exception. Other protected rosters remain excluded.
@@ -521,7 +521,7 @@ Branch `codex/expand-scoped-transaction-sources` · **Deployment** Included in a
 
 *08 September 2026 · AVL Season IV · #38*
 
-Branch `feat/gfx-production` · **Deployment** Included in a later production deployment record · 15 October 2026, 12:48 PM AEST
+Branch `feat/gfx-production` · **Deployment** Included in a later production deployment record · 15 October 2026, 12:48 PM GMT+10
 
 The local graphics runner is now available through `npm run gfx:run`, alongside the separate GFX production tooling.
 
@@ -531,7 +531,7 @@ The local graphics runner is now available through `npm run gfx:run`, alongside 
 
 *09 September 2026 · AVL Season IV · #39*
 
-Branch `feat/gfx-local-director` · **Deployment** Included in a later production deployment record · 15 October 2026, 12:48 PM AEST
+Branch `feat/gfx-local-director` · **Deployment** Included in a later production deployment record · 15 October 2026, 12:48 PM GMT+10
 
 - A classic match-card compositor can build the supplied layout from existing PNG player subjects and team logos.
 - The template uses explicit fonts and positioning, with comparison output and support for 4K scaling.
@@ -543,7 +543,7 @@ Branch `feat/gfx-local-director` · **Deployment** Included in a later productio
 
 *09 September 2026 · AVL Season IV · #40*
 
-Branch `fix/resultsedit-partial-sets` · **Deployment** Included in a later production deployment record · 9 September 2026, 7:11 PM AEST
+Branch `fix/resultsedit-partial-sets` · **Deployment** Included in a later production deployment record · 9 September 2026, 7:11 PM GMT+10
 
 - Round commencement again distributes the visual round header to the configured operational channels, alongside the full matchup block.
 - Commencing Season IV Playoff Round III records the final TRANSACTIONS PERMANENTLY CLOSED notice and prevents the ordinary transaction window from being reopened.
@@ -555,7 +555,7 @@ Branch `fix/resultsedit-partial-sets` · **Deployment** Included in a later prod
 
 *09 September 2026 · AVL Season IV · #41*
 
-Branch `fix/queue-transaction-interactions` · **Deployment** Included in a later production deployment record · 9 September 2026, 7:48 PM AEST
+Branch `fix/queue-transaction-interactions` · **Deployment** Included in a later production deployment record · 9 September 2026, 7:48 PM GMT+10
 
 - Claims, reschedules, force transactions and ordinary roster interactions now wait in a shared queue instead of immediately asking the user to try again.
 - Waiting interactions are acknowledged, while transaction-closure work keeps priority over queued roster changes.
@@ -567,7 +567,7 @@ Branch `fix/queue-transaction-interactions` · **Deployment** Included in a late
 
 *10 September 2026 · AVL Season IV · #42*
 
-Branch `feat/gfx-special-pipeline` · **Deployment** Included in a later production deployment record · 15 October 2026, 12:48 PM AEST
+Branch `feat/gfx-special-pipeline` · **Deployment** Included in a later production deployment record · 15 October 2026, 12:48 PM GMT+10
 
 - A separate special GFX workflow supports team matchups, Playoff features, Player of the Week and individual player graphics from a structured brief.
 - Reusable composition and finishing presets provide preview and final exports, with cached base images reused when only the finishing changes.
@@ -580,7 +580,7 @@ Branch `feat/gfx-special-pipeline` · **Deployment** Included in a later product
 
 *10 September 2026 · AVL Season IV · #43*
 
-Branch `feat/automatic-league-result-builder-slots` · **Deployment** Production deployment recorded · 10 September 2026, 2:47 AM AEST
+Branch `feat/automatic-league-result-builder-slots` · **Deployment** Production deployment recorded · 10 September 2026, 2:47 AM GMT+10
 
 - Expanded the officials workflow to three reusable slots and allocated an available slot to a claimed match.
 - Requested the Main Referee’s server link on match day and began full setup 30 minutes before the match.
@@ -592,7 +592,7 @@ Branch `feat/automatic-league-result-builder-slots` · **Deployment** Production
 
 *11 September 2026 · AVL Season IV · #44*
 
-Branch `codex/result-builder-live-editor` · **Deployment** Production deployment recorded · 11 September 2026, 9:53 PM AEST
+Branch `codex/result-builder-live-editor` · **Deployment** Production deployment recorded · 11 September 2026, 9:53 PM GMT+10
 
 - The preview now includes an Edit control for the author, body text, first two fields, thumbnail, image and footer.
 - Confirmed changes are stored as result-builder templates and retained after restarts.
@@ -604,7 +604,7 @@ Branch `codex/result-builder-live-editor` · **Deployment** Production deploymen
 
 *12 September 2026 · AVL Season IV · #45*
 
-Branch `codex/result-builder-global-live-editor` · **Deployment** Production deployment recorded · 12 September 2026, 2:02 PM AEST
+Branch `codex/result-builder-global-live-editor` · **Deployment** Production deployment recorded · 12 September 2026, 2:02 PM GMT+10
 
 - Expanded the editor to cover titles, links, colours, timestamps, author details, media, footers and reorderable fields.
 - Saved reusable templates that could fill in the teams and match times automatically.
@@ -615,7 +615,7 @@ Branch `codex/result-builder-global-live-editor` · **Deployment** Production de
 
 *12 September 2026 · AVL Season IV · #46*
 
-Branch `fix/result-officials-state-machine` · **Deployment** Production deployment recorded · 12 September 2026, 8:03 PM AEST
+Branch `fix/result-officials-state-machine` · **Deployment** Production deployment recorded · 12 September 2026, 8:03 PM GMT+10
 
 - Updating officials no longer resets an ongoing result-builder step or invalidates the current prompt solely because an informational update was posted.
 - A pending result preview refreshes its official credits while preserving the recorded scores and quote.
@@ -627,7 +627,7 @@ Branch `fix/result-officials-state-machine` · **Deployment** Production deploym
 
 *13 September 2026 · AVL Season IV · #47*
 
-Branch `codex/grand-final-reschedule-window` · **Deployment** Included in a later production deployment record · 13 September 2026, 10:12 PM AEST
+Branch `codex/grand-final-reschedule-window` · **Deployment** Included in a later production deployment record · 13 September 2026, 10:12 PM GMT+10
 
 - The Season IV Grand Final has its specific extended rescheduling window, without applying the same exception to a possible bracket reset.
 - New standard round windows use the revised Thursday cutoff, while previously stored deadlines retain their existing values.
@@ -639,7 +639,7 @@ Branch `codex/grand-final-reschedule-window` · **Deployment** Included in a lat
 
 *27 September 2026 · AVL Season IV · #48*
 
-Branch `feat/ringrole` · **Deployment** Production deployment recorded · 27 September 2026, 3:49 PM AEST
+Branch `feat/ringrole` · **Deployment** Production deployment recorded · 27 September 2026, 3:49 PM GMT+10
 
 - Added `/ringrole` for Council to register a championship role, label its season and include it in ring check.
 - Protected the previous championship record if the same role was registered for another season.
@@ -650,7 +650,7 @@ Branch `feat/ringrole` · **Deployment** Production deployment recorded · 27 Se
 
 *27 September 2026 · AVL Season IV · #49*
 
-Branch `fix/reminder-import` · **Deployment** Production deployment recorded · 27 September 2026, 5:05 PM AEST
+Branch `fix/reminder-import` · **Deployment** Production deployment recorded · 27 September 2026, 5:05 PM GMT+10
 
 The reminder worker's missing sent-reminder check has been restored to its imports.
 
@@ -660,7 +660,7 @@ The reminder worker's missing sent-reminder check has been restored to its impor
 
 *27 September 2026 · AVL Season IV · #50*
 
-Branch `feat/archive-season-four-roles` · **Deployment** Production deployment recorded · 27 September 2026, 6:09 PM AEST
+Branch `feat/archive-season-four-roles` · **Deployment** Production deployment recorded · 27 September 2026, 6:09 PM GMT+10
 
 - Active Captain, Vice Captain and team roles are cleared for the archived Season IV teams, while Fnatic is retained under this partial-archive step.
 - Roster names and historical records remain stored, and the archived roster text stays white regardless of current server membership.
@@ -672,7 +672,7 @@ Branch `feat/archive-season-four-roles` · **Deployment** Production deployment 
 
 *01 October 2026 · AVL Season IV · #51*
 
-Branch `task/pickups-team-command` · **Deployment** Production deployment recorded · 1 October 2026, 5:16 PM AEST
+Branch `task/pickups-team-command` · **Deployment** Production deployment recorded · 1 October 2026, 5:16 PM GMT+10
 
 - Pickup queues can display teaming and setup commands in separate code blocks once NeatQueue's final teams are available.
 - The workflow resolves Roblox usernames through Bloxlink where available and labels supported Discord-name fallbacks as unverified. Unresolved players prevent a complete teaming command from being posted.
@@ -684,7 +684,7 @@ Branch `task/pickups-team-command` · **Deployment** Production deployment recor
 
 *03 October 2026 · AVL Season IV · #52*
 
-Branch `task/pickups-vote-setup` · **Deployment** Production deployment recorded · 3 October 2026, 8:55 PM AEST
+Branch `task/pickups-vote-setup` · **Deployment** Production deployment recorded · 3 October 2026, 8:55 PM GMT+10
 
 - Posted the setup command when captain voting began and the player-teaming command when the draft finished.
 - Tracked the source messages so missed setup posts could recover after a restart.
@@ -695,7 +695,7 @@ Branch `task/pickups-vote-setup` · **Deployment** Production deployment recorde
 
 *03 October 2026 · AVL Season IV · #53*
 
-Branch `task/pickups-setup-order` · **Deployment** Production deployment recorded · 3 October 2026, 9:02 PM AEST
+Branch `task/pickups-setup-order` · **Deployment** Production deployment recorded · 3 October 2026, 9:02 PM GMT+10
 
 - The pickup setup command now runs `f3x me` first, before the team creation, colours, names and gameplay display settings.
 - Existing tracked setup posts can be updated to the corrected command without sending another host ping.
@@ -706,7 +706,7 @@ Branch `task/pickups-setup-order` · **Deployment** Production deployment record
 
 *04 October 2026 · AVL Season IV · #54*
 
-Branch `fix/ring-role-names-colours` · **Deployment** Included in a later production deployment record · 6 October 2026, 8:28 PM AEST
+Branch `fix/ring-role-names-colours` · **Deployment** Included in a later production deployment record · 6 October 2026, 8:28 PM GMT+10
 
 Preserved ring eligibility from a champion’s final archived roster across season changes and rejoins.
 
@@ -716,7 +716,7 @@ Preserved ring eligibility from a champion’s final archived roster across seas
 
 *04 October 2026 · AVL Season IV · #55*
 
-Branch `fix/s4-ring-retention` · **Deployment** Production deployment recorded · 6 October 2026, 8:28 PM AEST
+Branch `fix/s4-ring-retention` · **Deployment** Production deployment recorded · 6 October 2026, 8:28 PM GMT+10
 
 - Protected archived Season IV roster and playoff formatting from active-season spreadsheet synchronization.
 - Restored championship roles independently of past team and captain roles.
@@ -727,7 +727,7 @@ Branch `fix/s4-ring-retention` · **Deployment** Production deployment recorded 
 
 *06 October 2026 · AVL Season IV · #56*
 
-Branch `feat/live-member-count` · **Deployment** Production deployment recorded · 6 October 2026, 5:29 PM AEST
+Branch `feat/live-member-count` · **Deployment** Production deployment recorded · 6 October 2026, 5:29 PM GMT+10
 
 - The All Members voice channel will now show the current server member count, including bots.
 - The count is reconciled at startup, after joins and departures, and through a periodic check. Member verification uses a rate-safe REST fetch rather than repeated gateway requests.
@@ -756,7 +756,7 @@ Branch `feat/s5-open-applications` · **Deployment** Unverified in this archive.
 
 *08 October 2026 · AVL Season IV · #58*
 
-Branch `integrate/s5-open-applications` · **Deployment** Production deployment recorded · 8 October 2026, 9:43 PM AEST
+Branch `integrate/s5-open-applications` · **Deployment** Production deployment recorded · 8 October 2026, 9:43 PM GMT+10
 
 - The Season V application system has been integrated into the main bot, including private Captain tickets, temporary team roles and team-name reviews.
 - Team applications and rosters are connected to the 18 application slots in the Season V Spreadsheet, preserving the surrounding sheet layout.
@@ -769,7 +769,7 @@ Branch `integrate/s5-open-applications` · **Deployment** Production deployment 
 
 *08 October 2026 · AVL Season IV · #59*
 
-Branch `feat/s5-flag-images-role-divider` · **Deployment** Production deployment recorded · 8 October 2026, 9:59 PM AEST
+Branch `feat/s5-flag-images-role-divider` · **Deployment** Production deployment recorded · 8 October 2026, 9:59 PM GMT+10
 
 - Country flags in the application spreadsheet now use the supplied image assets, matched to Discord country roles and stored through the bot's asset archive.
 - New Season V team roles will be placed below the Teams divider.
@@ -780,7 +780,7 @@ Branch `feat/s5-flag-images-role-divider` · **Deployment** Production deploymen
 
 *08 October 2026 · AVL Season IV · #60*
 
-Branch `fix/s5-team-icon-sheet` · **Deployment** Production deployment recorded · 8 October 2026, 11:23 PM AEST
+Branch `fix/s5-team-icon-sheet` · **Deployment** Production deployment recorded · 8 October 2026, 11:23 PM GMT+10
 
 - Team icon cells will refresh their image links from the saved Discord archive when applications are submitted, icons are edited and scheduled reconciliation runs.
 - Empty icon slots are cleared without disturbing the spreadsheet's merged cells.
@@ -791,7 +791,7 @@ Branch `fix/s5-team-icon-sheet` · **Deployment** Production deployment recorded
 
 *08 October 2026 · AVL Season IV · #61*
 
-Branch `feat/s5-eligibility-entry` · **Deployment** Production deployment recorded · 8 October 2026, 11:45 PM AEST
+Branch `feat/s5-eligibility-entry` · **Deployment** Production deployment recorded · 8 October 2026, 11:45 PM GMT+10
 
 - Teams with an approved name and at least 6 players will be marked eligible, then offered Enter Season V rather than being enrolled automatically.
 - Confirmed entries are assigned an available TEAMS slot, with disbanded slots made available again.
@@ -803,7 +803,7 @@ Branch `feat/s5-eligibility-entry` · **Deployment** Production deployment recor
 
 *09 October 2026 · AVL Season IV · #62*
 
-Branch `feat/s5-application-formatting` · **Deployment** Production deployment recorded · 9 October 2026, 6:09 PM AEST
+Branch `feat/s5-application-formatting` · **Deployment** Production deployment recorded · 9 October 2026, 6:09 PM GMT+10
 
 - The application panel and welcome steps now use the supplied Season V layout, with separate name, BrickColor, HEX and logo steps.
 - Colour selections display matching swatches, with the uploaded logo included in the final application presentation.
@@ -816,7 +816,7 @@ Branch `feat/s5-application-formatting` · **Deployment** Production deployment 
 
 *09 October 2026 · AVL Season IV · #63*
 
-Branch `fix/officials-command-workflow` · **Deployment** Production deployment recorded · 9 October 2026, 6:12 PM AEST
+Branch `fix/officials-command-workflow` · **Deployment** Production deployment recorded · 9 October 2026, 6:12 PM GMT+10
 
 - Official match setup now provides copyable game commands instead of requiring the AutoHotkey setup path, in both the live panel and its simulation.
 - Referee team colours are selected to avoid white, pale colours and colours too close to the participating teams. Substitution-box guidance includes the relevant previews.
@@ -829,7 +829,7 @@ Branch `fix/officials-command-workflow` · **Deployment** Production deployment 
 
 *09 October 2026 · AVL Season IV · #64*
 
-Branch `feat/superdump-command-audit` · **Deployment** Production deployment recorded · 9 October 2026, 6:17 PM AEST
+Branch `feat/superdump-command-audit` · **Deployment** Production deployment recorded · 9 October 2026, 6:17 PM GMT+10
 
 - Added staff previews for match, application and other recurring bot messages, with a saved validation decision for each format.
 - Showed native Pick’em questions, choices and durations in a preview without opening an actual vote.
@@ -841,7 +841,7 @@ Branch `feat/superdump-command-audit` · **Deployment** Production deployment re
 
 *09 October 2026 · AVL Season IV · #65*
 
-Branch `fix/s5-disband-reapplication` · **Deployment** Production deployment recorded · 9 October 2026, 7:56 PM AEST
+Branch `fix/s5-disband-reapplication` · **Deployment** Production deployment recorded · 9 October 2026, 7:56 PM GMT+10
 
 - Disbanding now saves the team's changed state before updating its Discord presentation, preventing a failed message update from restoring the old application state.
 - The Apply entry point is refreshed for the affected member, with targeted recovery for applications stuck after a disband.
@@ -852,7 +852,7 @@ Branch `fix/s5-disband-reapplication` · **Deployment** Production deployment re
 
 *10 October 2026 · AVL Season IV · #66*
 
-Branch `fix/s5-team-text-contrast` · **Deployment** Production deployment recorded · 10 October 2026, 5:56 PM AEST
+Branch `fix/s5-team-text-contrast` · **Deployment** Production deployment recorded · 10 October 2026, 5:56 PM GMT+10
 
 Team name and BrickColor text will automatically use black or white according to the background colour in TEAM APPS and TEAMS, while preserving the existing font formatting.
 
@@ -862,7 +862,7 @@ Team name and BrickColor text will automatically use black or white according to
 
 *10 October 2026 · AVL Season IV · #67*
 
-Branch `feat/s5-webhook-branding` · **Deployment** Production deployment recorded · 10 October 2026, 10:44 PM AEST
+Branch `feat/s5-webhook-branding` · **Deployment** Production deployment recorded · 10 October 2026, 10:44 PM GMT+10
 
 - Managed AVL webhooks will be reconciled to the Season V name and avatar.
 - Outdated message overrides are prevented from replacing the current season branding, with a preview-and-apply maintenance path for existing webhooks.
@@ -873,7 +873,7 @@ Branch `feat/s5-webhook-branding` · **Deployment** Production deployment record
 
 *10 October 2026 · AVL Season IV · #68*
 
-Branch `feat/s5-application-entry` · **Deployment** Production deployment recorded · 10 October 2026, 11:14 PM AEST
+Branch `feat/s5-application-entry` · **Deployment** Production deployment recorded · 10 October 2026, 11:14 PM GMT+10
 
 - Submitted applications now show the intended green confirmation, with ticket deletion scheduled for 5 minutes and recoverable after a restart.
 - Application creation is processed in order to prevent duplicate tickets, with the correct Season V role mentions.
@@ -886,7 +886,7 @@ Branch `feat/s5-application-entry` · **Deployment** Production deployment recor
 
 *11 October 2026 · AVL Season IV · #69*
 
-Branch `fix/s5-team-apps-sync` · **Deployment** Included in a later production deployment record · 11 October 2026, 9:08 AM AEST
+Branch `fix/s5-team-apps-sync` · **Deployment** Included in a later production deployment record · 11 October 2026, 9:08 AM GMT+10
 
 - Team blocks are located by their numbered heading and C / VC labels, allowing application and entered-team slots to move across rows or columns.
 - Roster additions, removals and Vice Captain promotions follow the detected block, with old cells cleared and the six-player eligibility indicator updated.
@@ -898,7 +898,7 @@ Branch `fix/s5-team-apps-sync` · **Deployment** Included in a later production 
 
 *11 October 2026 · AVL Season IV · #70*
 
-Branch `fix/s5-application-polish` · **Deployment** Production deployment recorded · 11 October 2026, 9:08 AM AEST
+Branch `fix/s5-application-polish` · **Deployment** Production deployment recorded · 11 October 2026, 9:08 AM GMT+10
 
 - Uploaded team logos are preserved as supplied. Small colour swatches are kept to the recorded and final application messages.
 - The application conversation uses the intended initial webhook message followed by bot messages, with its counter reset correctly.
@@ -911,7 +911,7 @@ Branch `fix/s5-application-polish` · **Deployment** Production deployment recor
 
 *11 October 2026 · AVL Season IV · #71*
 
-Branch `fix/s5-universities-theme` · **Deployment** Production deployment recorded · 11 October 2026, 9:13 AM AEST
+Branch `fix/s5-universities-theme` · **Deployment** Production deployment recorded · 11 October 2026, 9:13 AM GMT+10
 
 The Season V application theme has been changed to Universities.
 
@@ -921,7 +921,7 @@ The Season V application theme has been changed to Universities.
 
 *11 October 2026 · AVL Season IV · #72*
 
-Branch `fix/s5-recorded-green` · **Deployment** Production deployment recorded · 11 October 2026, 9:21 AM AEST
+Branch `fix/s5-recorded-green` · **Deployment** Production deployment recorded · 11 October 2026, 9:21 AM GMT+10
 
 Recorded name, BrickColor, HEX and icon messages will use green accents again, including a skipped HEX step. Input prompts remain blue.
 
@@ -931,7 +931,7 @@ Recorded name, BrickColor, HEX and icon messages will use green accents again, i
 
 *11 October 2026 · AVL Season IV · #73*
 
-Branch `fix/s5-launch-reliability` · **Deployment** Production deployment recorded · 11 October 2026, 12:13 PM AEST
+Branch `fix/s5-launch-reliability` · **Deployment** Production deployment recorded · 11 October 2026, 12:13 PM GMT+10
 
 - Application and roster spreadsheet updates now retry from the latest saved team state after failures, rather than leaving a failed update unresolved.
 - Disbanded applications have their old review controls cancelled, and name decisions require the appropriate active Moderator access.
@@ -946,7 +946,7 @@ Branch `fix/s5-launch-reliability` · **Deployment** Production deployment recor
 
 *11 October 2026 · AVL Season V · #74*
 
-Branch `fix/s5-sheet-text-fitting` · **Deployment** Production deployment recorded · 11 October 2026, 11:31 PM AEST
+Branch `fix/s5-sheet-text-fitting` · **Deployment** Production deployment recorded · 11 October 2026, 11:31 PM GMT+10
 
 - Team and player names are measured against their spreadsheet cell widths, using the intended fonts, and reduced where necessary to fit.
 - Shorter names and cleared slots return to their normal font sizes. Text overflow is clipped without changing the existing cell widths or merges.
@@ -957,7 +957,7 @@ Branch `fix/s5-sheet-text-fitting` · **Deployment** Production deployment recor
 
 *11 October 2026 · AVL Season V · #75*
 
-Branch `fix/s5-name-size-thresholds` · **Deployment** Production deployment recorded · 11 October 2026, 11:39 PM AEST
+Branch `fix/s5-name-size-thresholds` · **Deployment** Production deployment recorded · 11 October 2026, 11:39 PM GMT+10
 
 Team-name fitting now allows less spare padding before reducing the font size, keeping names at 12pt where they fit. Player username padding is unchanged.
 
@@ -967,7 +967,7 @@ Team-name fitting now allows less spare padding before reducing the font size, k
 
 *11 October 2026 · AVL Season V · #76*
 
-Branch `fix/s5-name-padding` · **Deployment** Production deployment recorded · 11 October 2026, 11:42 PM AEST
+Branch `fix/s5-name-padding` · **Deployment** Production deployment recorded · 11 October 2026, 11:42 PM GMT+10
 
 Reduced the padding used to measure long team names so more could stay at 12pt. Player username sizing stayed the same.
 
@@ -977,7 +977,7 @@ Reduced the padding used to measure long team names so more could stay at 12pt. 
 
 *11 October 2026 · AVL Season V · #77*
 
-Branch `fix/s5-startup-webhook-block` · **Deployment** Production deployment recorded · 11 October 2026, 11:52 PM AEST
+Branch `fix/s5-startup-webhook-block` · **Deployment** Production deployment recorded · 11 October 2026, 11:52 PM GMT+10
 
 - Webhooks already using the correct Season V branding will no longer receive unnecessary repeated avatar updates.
 - Branding reconciliation runs without blocking the bot from becoming ready to handle commands.
@@ -988,7 +988,7 @@ Branch `fix/s5-startup-webhook-block` · **Deployment** Production deployment re
 
 *12 October 2026 · AVL Season V · #78*
 
-Branch `fix/s5-team-role-order` · **Deployment** Production deployment recorded · 12 October 2026, 12:03 AM AEST
+Branch `fix/s5-team-role-order` · **Deployment** Production deployment recorded · 12 October 2026, 12:03 AM GMT+10
 
 - Team roles will be arranged with older teams at the top and newer teams at the bottom, using their role creation order.
 - Renaming or enrolling a team will not move it to a new position solely because that action occurred later.
@@ -999,7 +999,7 @@ Branch `fix/s5-team-role-order` · **Deployment** Production deployment recorded
 
 *12 October 2026 · AVL Season V · #79*
 
-Branch `fix/lightning-username-font` · **Deployment** Production deployment recorded · 12 October 2026, 12:07 AM AEST
+Branch `fix/lightning-username-font` · **Deployment** Production deployment recorded · 12 October 2026, 12:07 AM GMT+10
 
 Preserved an approved 8pt roster display exception after automatic spreadsheet synchronization.
 
@@ -1009,7 +1009,7 @@ Preserved an approved 8pt roster display exception after automatic spreadsheet s
 
 *13 October 2026 · AVL Season V · #80*
 
-Branch `fix/spreadsheet-image-refresh` · **Deployment** Production deployment recorded · 13 October 2026, 5:40 PM AEST
+Branch `fix/spreadsheet-image-refresh` · **Deployment** Production deployment recorded · 13 October 2026, 5:40 PM GMT+10
 
 Renewed expiring image references used in roster sheets. Failed updates could retry without rewriting roster values or formatting.
 
@@ -1019,7 +1019,7 @@ Renewed expiring image references used in roster sheets. Failed updates could re
 
 *15 October 2026 · AVL Season V · #81*
 
-Branch `chore/consolidate-avl-workspaces` · **Deployment** Production deployment recorded · 15 October 2026, 12:48 PM AEST
+Branch `chore/consolidate-avl-workspaces` · **Deployment** Production deployment recorded · 15 October 2026, 12:48 PM GMT+10
 
 - Previously separate AVL bot and local GFX development work has been brought into the repository's main development history.
 - The GFX tools remain optional and separate from the Discord bot runtime, with workspace guidance and checks for the consolidated setup.
@@ -1030,7 +1030,7 @@ Branch `chore/consolidate-avl-workspaces` · **Deployment** Production deploymen
 
 *22 October 2026 · AVL Season V · #82*
 
-Branch `feat/avlcaptains` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM AEST
+Branch `feat/avlcaptains` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM GMT+10
 
 - `/avlcaptains` will post enrolled current-season teams and their Captains in the formatting channel, following the TEAMS spreadsheet order.
 - The list uses team emojis and bold names without pinging Captains. Pending applications and disbanded teams are excluded.
@@ -1041,7 +1041,7 @@ Branch `feat/avlcaptains` · **Deployment** Included in a later production deplo
 
 *22 October 2026 · AVL Season V · #83*
 
-Branch `fix/s5-transaction-roster-display` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM AEST
+Branch `fix/s5-transaction-roster-display` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM GMT+10
 
 Season V transaction messages will show rosters out of 12 players rather than 13, with a targeted repair for the affected existing roster displays.
 
@@ -1051,7 +1051,7 @@ Season V transaction messages will show rosters out of 12 players rather than 13
 
 *22 October 2026 · AVL Season V · #84*
 
-Branch `fix/unknown-international-flag` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM AEST
+Branch `fix/unknown-international-flag` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM GMT+10
 
 The Unknown / International flag has been replaced with a grey question mark, with the matching archived asset and spreadsheet repair support.
 
@@ -1061,7 +1061,7 @@ The Unknown / International flag has been replaced with a grey question mark, wi
 
 *22 October 2026 · AVL Season V · #85*
 
-Branch `feat/s5-workflow-reliability` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM AEST
+Branch `feat/s5-workflow-reliability` · **Deployment** Included in a later production deployment record · 23 October 2026, 3:02 AM GMT+10
 
 - Moved Google Sheets network writes out of the shared command queue.
 - Gave `/avlsnake` recipients controls to accept, deny or block. Pending requests expired when the transaction window closed.
@@ -1075,7 +1075,7 @@ Branch `feat/s5-workflow-reliability` · **Deployment** Included in a later prod
 
 *22 October 2026 · AVL Season V · #86*
 
-Branch `feat/channel-headers` · **Deployment** Production deployment recorded · 23 October 2026, 3:02 AM AEST
+Branch `feat/channel-headers` · **Deployment** Production deployment recorded · 23 October 2026, 3:02 AM GMT+10
 
 - Generated a branded header and purpose description for newly created text and announcement channels.
 - Used the channel topic when available and rendered headers for channels without prepared artwork.
@@ -1087,7 +1087,7 @@ Branch `feat/channel-headers` · **Deployment** Production deployment recorded �
 
 *22 October 2026 · AVL Season V · #87*
 
-Branch `main` · **Deployment** Production deployment recorded · 23 October 2026, 3:02 AM AEST
+Branch `main` · **Deployment** Production deployment recorded · 23 October 2026, 3:02 AM GMT+10
 
 Merged the [automatic channel introductions](#changelog-86) into the main branch. This entry records the integration of the same feature.
 
@@ -1099,7 +1099,7 @@ These entries group related changes from the league’s production repository. T
 
 ### Roster eligibility and new-channel defaults
 
-*27 October 2026 · AEST · #88*
+*27 October 2026 · GMT+10 · #88*
 
 - Seasonal consent resets and player-status rules became part of roster operations. Country flags persist across departures and rejoins.
 - Channel introductions use simpler descriptions, and NeatQueue channels are excluded.
@@ -1110,7 +1110,7 @@ Production PRs #89, #90, #91.
 
 ### Discord AI, pickup identity and introduction review
 
-*28 October 2026 – 29 October 2026 · AEST · #89*
+*28 October 2026 – 29 October 2026 · GMT+10 · #89*
 
 - Added a Discord assistant that can inspect the deployed repository. Responses moved to standalone messages with link previews suppressed.
 - Pickup accounts refresh against current identity data. Staff can review and revise new-channel introductions before publication.
@@ -1121,7 +1121,7 @@ Production PRs #92, #93, #94, #95.
 
 ### AI routing, ring histories and season banners
 
-*29 October 2026 – 30 October 2026 · AEST · #90*
+*29 October 2026 – 30 October 2026 · GMT+10 · #90*
 
 - The assistant gained adaptive model selection, escalation, shared tools and interactive controls.
 - Troll ring histories now split into readable embeds with a consistent first-card identity and continuation thumbnails.
@@ -1133,7 +1133,7 @@ Production PRs #96, #97, #98, #99, #100, #101.
 
 ### Season V application modal and recording descriptions
 
-*30 October 2026 · AEST · #91*
+*30 October 2026 · GMT+10 · #91*
 
 - The Apply button opens a modal for team name, BrickColor, HEX colour and a required icon. Older application buttons route into the modal too.
 - An owner captain can preview application notifications. Season V YouTube descriptions use the revised links and formatting.
@@ -1144,7 +1144,7 @@ Production PRs #102, #103, #104, #105.
 
 ### Season banners, trophies and role colour recovery
 
-*3 November 2026 – 14 November 2026 · AEST · #92*
+*3 November 2026 – 14 November 2026 · GMT+10 · #92*
 
 - Added the Season III banner to Bot Updates and made trophy names follow role-icon availability.
 - Hardened permissions and post recovery. Season V sheet reconciliation ignores JSON key order so equivalent records do not trigger spurious changes.
@@ -1156,7 +1156,7 @@ Production PRs #106, #109, #110, #111.
 
 ### Giveaways and roster tools
 
-*8 December 2026 · AEST · #93*
+*8 December 2026 · GMT+10 · #93*
 
 - AVL took over Carl-bot’s reaction roles, sticky role handling and giveaways. Staff can view giveaway participants.
 - Roster transactions became quicker and the revised Discord workflows kept track of the relevant team and player state.
@@ -1167,7 +1167,7 @@ Production PRs #112, #113.
 
 ### Eligibility, captain transfers and disbandment
 
-*11 December 2026 · AEST · #94*
+*11 December 2026 · GMT+10 · #94*
 
 - Eligibility embeds show the live roster count, Council name approval and an entry button. Transaction, profile and sheet links use regular link styling.
 - Vice Captain appointments can be made directly. Captain transfer decisions edit the original request. Disbandment uses an embed and a temporary team-role ping.
@@ -1178,7 +1178,7 @@ Production PRs #114, #115.
 
 ### League permissions and production data
 
-*10 December 2026 – 11 December 2026 · AEST · #95*
+*10 December 2026 – 11 December 2026 · GMT+10 · #95*
 
 - Tightened Discord command and button permissions, protected private match delivery and checked self-service roles at the point of assignment.
 - Removed production dependence on starter data and made spreadsheet writes use explicit literal values and formulas.
@@ -1195,7 +1195,7 @@ Production commits `f522ef9`, `6d46cc3`, `8924efa`.
 
 ### 12 December · Season V changes
 
-*12 December 2026 · AEST · #96*
+*12 December 2026 · GMT+10 · #96*
 
 lunicritic has pushed **10 new changes** to the AVL bot, regarding Season V team management, applications, transactions and member roles.
 #### Changes
