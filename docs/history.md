@@ -1217,7 +1217,4 @@ lunicritic has pushed **10 new changes** to the AVL bot, regarding Season V team
 - Human members receive all five border roles automatically, and the bot restores missing borders. Existing borders were removed from Discord bot accounts.
 - The repository now defaults to testing, merging, deploying and verifying requested bot changes in production.
 
-#### What this means for you
-Team leaders can manage edits and enter Season V through the current controls. The league can take up to ten teams, and transaction thumbnails stay inside their embeds.
-
 Production PRs #116–129.
