@@ -8,4 +8,4 @@
 
 When a change starts in the private AVL deployment, bring across reviewed code and a public-facing note. Keep member data, private configuration, runtime logs, backups and credentials outside the public project. Use sample or synthetic fixtures.
 
-Keep the [numbered history headings](docs/history.md) stable. Discord archive links point to those headings.
+Keep the [development history](docs/history.md) anchor names stable. Existing Discord posts can link to a numbered anchor even when an entry’s heading changes.
